@@ -1,0 +1,8 @@
+node_modules
+feasibleFavorites.json
+feasibleItems.json
+itemRecipes.json
+itemsAndPokes.json
+pokemon.json
+townsWithItems.json
+townsWithoutItems.json

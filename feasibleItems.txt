@@ -1,0 +1,153 @@
+
+============ Neutral
+
+Storage box
+Office cabinet
+Antique chest
+Straw table
+Log table
+Side table
+Counter
+Wall-mounted table
+Exhibition stand
+Food counter
+Plain table
+Antique table
+Office desk
+Iron rack
+Straw stool
+Simple cushion
+Log chair
+Resort stool
+Stylish stool
+Industrial chair
+Pop art sofa
+Wooden stool
+Iron chair
+Public seat
+Box sofa
+Plain chair
+Chic chair
+Fancy chair
+Spectator chair
+Office chair
+Pop art chair
+Wooden bench
+Plain sofa
+Chic sofa
+Industrial bench
+Straw bed
+Wall mirror
+Wooden plate
+Plate
+Party platter
+Picnic basket
+Mug
+Table setting
+Pencil holder
+Fancy pen
+Letter
+Book
+Open book
+CD rack
+Magazine rack
+Mini bookcase
+Dining cabinet
+Alarm clock
+Toy blocks
+Pinwheels
+Small vase
+Knitting supplies
+Game Boy system
+Cardboard boxes
+Ship's wheel
+Wall calendar
+Decorative bookshelf
+Decorative storage shelf
+Party bunting
+Hanging scroll
+Sandbox
+Concrete pipe
+Cart
+Perch
+Wooden birdhouse
+Mailbox
+Weather vane
+Gravestone
+Cannon
+Canoe
+Menu board
+Sign
+Garbage bags
+Garbage bin
+Sewer-hole cover
+Sandbags
+Excavation tools
+Tires
+Metal drum
+Handcar
+Cash register
+Iron scaffold
+
+Wooden crate
+Worn wooden crate
+Office shelf
+
+Punching bag
+
+============ Bright
+
+Mushroom streetlight
+Town streetlight
+Harbor streetlight
+Double streetlight
+Mushroom lamp
+Plain lamp
+Model planet
+Garden light
+Lantern
+Wall light
+Shell lamp
+Resort light
+Spotlight
+
+Surface light
+
+============ Humid
+
+Extravagant flowers?
+Washing machine?
+Toilet?
+Sink?
+Cleaning supplies?
+Shower
+Bathtub
+Humidifier
+Decorative plant shelf?
+Wreath?
+Vine wall decoration?
+
+============ Dry
+
+Smooth Rock
+
+============ Warm
+
+Cooking stove?
+Campfire
+Wall torch?
+
+============ Cool
+
+Refrigerator
+Fan?
+
+============ Big bed
+
+Poke Ball bed
+Wooden bed
+Plain bed
+Resort hammock
+Industrial bed
+
+

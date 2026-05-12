@@ -1,0 +1,9029 @@
+{
+  "items": [
+    {
+      "name": "Adrenaline Orb",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Adventure kit",
+      "category": "Toy",
+      "favorites": [
+        "Containers",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Aether Paradise",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Afternoon tea set",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Gatherings",
+        "Looks like food",
+        "Luxury"
+      ]
+    },
+    {
+      "name": "Air conditioner",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Metal stuff",
+        "Nice breezes",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Alarm Clock",
+      "category": "Toy",
+      "favorites": [
+        "Glass stuff",
+        "Metal stuff",
+        "Noisy stuff",
+        "Round stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Antique bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Luxury",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Antique Chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric",
+        "Luxury",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Antique chandelier",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Luxury",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Antique chest",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Luxury",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Antique clock",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Glass stuff",
+        "Luxury",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Antique closet",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Luxury",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Antique dresser",
+      "category": "Toy",
+      "favorites": [
+        "Glass stuff",
+        "Luxury"
+      ]
+    },
+    {
+      "name": "Antique sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric",
+        "Group Activities",
+        "Luxury",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Antique table",
+      "category": null,
+      "favorites": [
+        "Luxury",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Arcade machine",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Play spaces"
+      ]
+    },
+    {
+      "name": "Arcanine doll",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Fabric"
+      ]
+    },
+    {
+      "name": "Area Zero",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Armor Fossil",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Round stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Armor fragment",
+      "category": null,
+      "favorites": [
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Arrow sign",
+      "category": "Decoration",
+      "favorites": [
+        "Letters and words",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Audio mixer",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Electronics",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Auspicious Armor",
+      "category": "Decoration",
+      "favorites": [
+        "Luxury",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Balloons",
+      "category": "Toy",
+      "favorites": [
+        "Colorful stuff",
+        "Gatherings",
+        "Play spaces",
+        "Round stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Barrel",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Metal stuff",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Bathtime set",
+      "category": "Toy",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Lots of water",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Bathtub",
+      "category": "Decoration",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Battle! (Gym Leader Battle)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Battle! (Gym Leader) 1",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Battle! (Gym Leader) 2",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Beach chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Ocean vibes",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Beach parasol",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Lots of water",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Beautiful flower",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Beautiful flower (pink)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Beautiful flower (purple)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Beautiful flower (white)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Beautiful flower (yellow)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Bell",
+      "category": "Toy",
+      "favorites": [
+        "Metal stuff",
+        "Shiny stuff",
+        "Strange stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Bell Tower",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Berry basket",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Looks like food",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Berry bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Looks like food",
+        "Lots of nature",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Berry case",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Cute stuff",
+        "Looks like food",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Berry chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Cute stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Berry clock",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Looks like food",
+        "Lots of nature",
+        "Round stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Berry hanging lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Looks like food",
+        "Lots of nature",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Berry print",
+      "category": null,
+      "favorites": [
+        "Looks like food",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Berry print (wallpaper)",
+      "category": null,
+      "favorites": [
+        "Looks like food",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Berry table",
+      "category": null,
+      "favorites": [
+        "Looks like food",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Berry table lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Looks like food",
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Berry wall decoration",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Gatherings",
+        "Looks like food",
+        "Lots of nature",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Big drum",
+      "category": "Toy",
+      "favorites": [
+        "Round stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Big Nugget",
+      "category": "Toy",
+      "favorites": [
+        "Metal stuff",
+        "Round stuff",
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Big Root",
+      "category": null,
+      "favorites": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Big storage box",
+      "category": null,
+      "favorites": [
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Bike",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Exercise",
+        "Metal stuff",
+        "Rides",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Black paint",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Blank canvas",
+      "category": "Decoration",
+      "favorites": [
+        "Fabric",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Blue meteor lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Blue paint",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Bonfire",
+      "category": "Decoration",
+      "favorites": [
+        "Group Activities",
+        "Lots of fire",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Boo-in-the-box",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Group Activities",
+        "Play spaces",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Book",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Bookcase",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Complicated stuff",
+        "Containers",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Bouncy blue bathtub",
+      "category": "Decoration",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Lots of water",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Boutique",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Box Sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Broken streetlight",
+      "category": null,
+      "favorites": [
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Campfire",
+      "category": "Relaxation",
+      "favorites": [
+        "Group Activities",
+        "Lots of fire",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Camping chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Metal stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Cannon",
+      "category": "Toy",
+      "favorites": [
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Canoe",
+      "category": "Toy",
+      "favorites": [
+        "Group Activities",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Card reader",
+      "category": "Decoration",
+      "favorites": [
+        "Complicated stuff",
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Cardboard boxes",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Gatherings"
+      ]
+    },
+    {
+      "name": "Cash register",
+      "category": null,
+      "favorites": [
+        "Complicated stuff",
+        "Containers",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Castform weather charm",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Spinning stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Caves of Mt. Moon",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "CD player",
+      "category": "Toy",
+      "favorites": [
+        "Electronics",
+        "Group Activities",
+        "Noisy stuff"
+      ]
+    },
+    {
+      "name": "CD rack",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Complicated stuff",
+        "Containers",
+        "Gatherings",
+        "Strange stuff",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Ceiling fan",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Nice breezes",
+        "Spinning stuff",
+        "Strange stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Cell phone",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Chansey plant",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Cute stuff",
+        "Luxury",
+        "Pretty flowers",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Charcoal",
+      "category": null,
+      "favorites": [
+        "Lots of fire"
+      ]
+    },
+    {
+      "name": "Chic chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Luxury",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Chic sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Luxury",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Chic streetlight",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Shiny stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Chic table",
+      "category": null,
+      "favorites": [
+        "Luxury"
+      ]
+    },
+    {
+      "name": "Chocolate cookies",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Gatherings",
+        "Looks like food",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Cleaning supplies",
+      "category": "Toy",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Clear Amulet",
+      "category": null,
+      "favorites": [
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Clear Bell",
+      "category": "Toy",
+      "favorites": [
+        "Noisy stuff",
+        "Round stuff",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Clefairy doll",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Computer",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Concrete pipe",
+      "category": "Decoration",
+      "favorites": [
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Construction supplies",
+      "category": "Decoration",
+      "favorites": [
+        "Construction",
+        "Containers",
+        "Gatherings",
+        "Group Activities",
+        "Metal stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Contest Spectacular",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Control unit",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff"
+      ]
+    },
+    {
+      "name": "Cooking stove",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Lots of fire",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Cool bass guitar",
+      "category": "Toy",
+      "favorites": [
+        "Electronics",
+        "Noisy stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Cool electric guitar",
+      "category": "Toy",
+      "favorites": [
+        "Electronics",
+        "Noisy stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Copper ingot",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Copper ore",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Corkboard",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Gatherings",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Corrugated metal",
+      "category": "Road",
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Cotton Spores",
+      "category": null,
+      "favorites": [
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Crystal ball",
+      "category": "Toy",
+      "favorites": [
+        "Fabric",
+        "Glass stuff",
+        "Round stuff",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Crystal fragment",
+      "category": null,
+      "favorites": [
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Cute bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Cute chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Cute dresser",
+      "category": "Toy",
+      "favorites": [
+        "Containers",
+        "Cute stuff",
+        "Glass stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Cute flower",
+      "category": null,
+      "favorites": [
+        "Cute stuff",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Cute flower (blue)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Cute flower (pink)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Cute flower (white)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Cute flower (yellow)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Cute lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Cute sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Group Activities",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Cute table",
+      "category": null,
+      "favorites": [
+        "Cute stuff"
+      ]
+    },
+    {
+      "name": "Cutting board",
+      "category": null,
+      "favorites": [
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Cyan paint",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Deck chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Decorative bookshelf",
+      "category": "Decoration",
+      "favorites": [
+        "Gatherings",
+        "Letters and words"
+      ]
+    },
+    {
+      "name": "Decorative plant shelf",
+      "category": "Decoration",
+      "favorites": [
+        "Gatherings",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Decorative storage shelf",
+      "category": "Decoration",
+      "favorites": [
+        "Gatherings",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Desk light",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Despot Fossil (body)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Despot Fossil (head)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Despot Fossil (legs)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Despot Fossil (tail)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Digital camera",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Dining cabinet",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Gatherings",
+        "Glass stuff",
+        "Luxury",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Ditto doll",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Ditto Flag",
+      "category": null,
+      "favorites": [
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Double streetlight",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Dragonite doll",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Dress Up With Props",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Driftveil City",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Ecruteak City",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Eerie candle",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Lots of fire",
+        "Spooky stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Eevee doll",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Elegant flower",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Elegant flower (orange)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Elegant flower (pink)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Elegant flower (red)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Elegant flower (yellow)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Excavation tools",
+      "category": "Toy",
+      "favorites": [
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Extravagant flowers",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Pretty flowers",
+        "Stone stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Fairy Feather",
+      "category": null,
+      "favorites": [
+        "Cute stuff"
+      ]
+    },
+    {
+      "name": "Fan",
+      "category": "Toy",
+      "favorites": [
+        "Electronics",
+        "Metal stuff",
+        "Nice breezes",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Fancy chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Luxury",
+        "Soft stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Fancy pen",
+      "category": "Decoration",
+      "favorites": [
+        "Complicated stuff",
+        "Luxury",
+        "Metal stuff",
+        "Sharp stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Fiery Magby statue",
+      "category": "Toy",
+      "favorites": [
+        "Lots of fire",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Fire hydrant",
+      "category": "Decoration",
+      "favorites": [
+        "Lots of water",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Firepit",
+      "category": "Decoration",
+      "favorites": [
+        "Group Activities",
+        "Lots of fire",
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Firework (blue)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Firework (green)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Firework (red)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Firework (white)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Firework (yellow)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "First aid kit",
+      "category": "Toy",
+      "favorites": [
+        "Colorful stuff",
+        "Containers",
+        "Healing",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Fishing rod",
+      "category": "Toy",
+      "favorites": [
+        "Metal stuff",
+        "Ocean vibes",
+        "Slender objects",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Flame Orb",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Flat-leaf plant",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Lots of nature",
+        "Pretty flowers",
+        "Slender objects",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Floor switch",
+      "category": null,
+      "favorites": [
+        "Electronics"
+      ]
+    },
+    {
+      "name": "Flower backpack",
+      "category": null,
+      "favorites": [
+        "Containers",
+        "Cute stuff",
+        "Pretty flowers",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Flower cushion",
+      "category": null,
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Pretty flowers",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Flower garland",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Gatherings",
+        "Pretty flowers",
+        "Soft stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Flowery table setting",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Gatherings",
+        "Group Activities",
+        "Pretty flowers",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Fluff",
+      "category": null,
+      "favorites": [
+        "Fabric",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Fluorescent light",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Shiny stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Folding chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Metal stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Food counter",
+      "category": "Decoration",
+      "favorites": [
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Fortree City",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Frame",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Letters and words",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Fried potatoes",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Gatherings",
+        "Looks like food"
+      ]
+    },
+    {
+      "name": "Fuchsia City Theme",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Funky diffuser",
+      "category": "Toy",
+      "favorites": [
+        "Lots of water",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Game Boy system",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Group Activities"
+      ]
+    },
+    {
+      "name": "Game Corner",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Gaming bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Colorful stuff",
+        "Electronics",
+        "Group Activities",
+        "Shiny stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Gaming chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Colorful stuff",
+        "Electronics",
+        "Fabric",
+        "Luxury",
+        "Shiny stuff",
+        "Soft stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Gaming fridge",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Containers",
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Gaming light",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Electronics",
+        "Gatherings",
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Gaming PC",
+      "category": "Toy",
+      "favorites": [
+        "Colorful stuff",
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Garbage bags",
+      "category": "Decoration",
+      "favorites": [
+        "Garbage",
+        "Gatherings"
+      ]
+    },
+    {
+      "name": "Garbage bin",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Garbage",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Garden bench",
+      "category": "Relaxation",
+      "favorites": [
+        "Group Activities",
+        "Lots of nature",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Garden chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Lots of nature",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Garden flowers",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Garden light",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Garden ornament",
+      "category": "Decoration",
+      "favorites": [
+        "Gatherings",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Garden table",
+      "category": null,
+      "favorites": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Glass",
+      "category": null,
+      "favorites": [
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Glass window",
+      "category": null,
+      "favorites": [
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Gold Bottle Cap",
+      "category": null,
+      "favorites": [
+        "Round stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Gold ingot",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Gold ore",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Gold Teeth",
+      "category": "Toy",
+      "favorites": [
+        "Metal stuff",
+        "Shiny stuff",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Gravestone",
+      "category": "Decoration",
+      "favorites": [
+        "Letters and words",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Green meteor lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Green paint",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Grubby book",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Garbage",
+        "Letters and words"
+      ]
+    },
+    {
+      "name": "Grubby cell phone",
+      "category": "Toy",
+      "favorites": [
+        "Garbage"
+      ]
+    },
+    {
+      "name": "Grubby letter",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Garbage",
+        "Letters and words"
+      ]
+    },
+    {
+      "name": "Grubby newspaper",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Garbage",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Grubby notepad",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Garbage",
+        "Letters and words"
+      ]
+    },
+    {
+      "name": "Grubby papers",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Garbage",
+        "Letters and words"
+      ]
+    },
+    {
+      "name": "Grubby tablet",
+      "category": "Toy",
+      "favorites": [
+        "Garbage"
+      ]
+    },
+    {
+      "name": "Guest-room bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Luxury",
+        "Soft stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Gym emblem statue",
+      "category": "Decoration",
+      "favorites": [
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Handcar",
+      "category": null,
+      "favorites": [
+        "Rides"
+      ]
+    },
+    {
+      "name": "Hanging banner",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric"
+      ]
+    },
+    {
+      "name": "Hanging scroll",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Letters and words",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Harbor streetlight",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Ocean vibes",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Hau'oli City (Day)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Headbutt Fossil (body)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Headbutt Fossil (head)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Headbutt Fossil (tail)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Heart Scale",
+      "category": null,
+      "favorites": [
+        "Cute stuff"
+      ]
+    },
+    {
+      "name": "Hoppip water bottle",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Containers",
+        "Cute stuff",
+        "Lots of water"
+      ]
+    },
+    {
+      "name": "Horsea fountain",
+      "category": "Toy",
+      "favorites": [
+        "Lots of water",
+        "Ocean vibes",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Humidifier",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Healing",
+        "Lots of water",
+        "Round stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Indigo meteor lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Industrial bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Metal stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Industrial bench",
+      "category": "Relaxation",
+      "favorites": [
+        "Group Activities",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Industrial chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Industrial desk",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Inflatable boat",
+      "category": "Relaxation",
+      "favorites": [
+        "Blocky stuff",
+        "Group Activities",
+        "Lots of water",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Inflatable Sudowoodo",
+      "category": "Toy",
+      "favorites": [
+        "Slender objects",
+        "Strange stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Information board",
+      "category": "Decoration",
+      "favorites": [
+        "Complicated stuff",
+        "Letters and words",
+        "Metal stuff",
+        "Shiny stuff",
+        "Stone stuff",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Iron Ball",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Iron bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Metal stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Iron bench",
+      "category": "Relaxation",
+      "favorites": [
+        "Group Activities",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Blocky stuff",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron deposit",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron door",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron gate",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron ingot",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron ladder",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron ore",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron pipes",
+      "category": "Decoration",
+      "favorites": [
+        "Construction",
+        "Gatherings",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron rack",
+      "category": null,
+      "favorites": [
+        "Hard stuff"
+      ]
+    },
+    {
+      "name": "Iron scaffold",
+      "category": "Road",
+      "favorites": [
+        "Construction"
+      ]
+    },
+    {
+      "name": "Iron stand",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Hard stuff",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Iron steps",
+      "category": "Road",
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron table",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron wall",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron-plate flooring",
+      "category": "Road",
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron-plate flooring (wallpaper)",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Iron-scaffold plank",
+      "category": "Road",
+      "favorites": [
+        "Construction"
+      ]
+    },
+    {
+      "name": "Jaw Fossil",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Jewel wall decoration",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Luxury",
+        "Stone stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Jubilife Village",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Juice trio",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Containers",
+        "Gatherings",
+        "Glass stuff",
+        "Looks like food"
+      ]
+    },
+    {
+      "name": "Jumbled cords",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Containers",
+        "Electronics",
+        "Garbage",
+        "Gatherings",
+        "Group Activities",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Knitting supplies",
+      "category": "Toy",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric",
+        "Gatherings",
+        "Group Activities",
+        "Lots of dirt",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Lagging Tail",
+      "category": null,
+      "favorites": [
+        "Hard stuff"
+      ]
+    },
+    {
+      "name": "Lantern",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Laptop",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Large Lost Relic",
+      "category": null,
+      "favorites": [
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Large mirror",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Glass stuff",
+        "Luxury",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Large ventilation fan",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Metal stuff",
+        "Nice breezes",
+        "Spinning stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Laser sensor",
+      "category": null,
+      "favorites": [
+        "Electronics"
+      ]
+    },
+    {
+      "name": "Leafy plant",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Pretty flowers",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Leftovers",
+      "category": null,
+      "favorites": [
+        "Looks like food"
+      ]
+    },
+    {
+      "name": "Letter",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Life Orb",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Light Clay",
+      "category": null,
+      "favorites": [
+        "Soft stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Log Bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Fabric",
+        "Lots of nature",
+        "Soft stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Log chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Log table",
+      "category": null,
+      "favorites": [
+        "Lots of nature",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Lucky Egg",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Lunch box",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Gatherings",
+        "Looks like food"
+      ]
+    },
+    {
+      "name": "Luxury bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Group Activities",
+        "Luxury",
+        "Soft stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Luxury chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Luxury",
+        "Metal stuff",
+        "Spooky stuff"
+      ]
+    },
+    {
+      "name": "Luxury dresser",
+      "category": "Toy",
+      "favorites": [
+        "Containers",
+        "Glass stuff",
+        "Luxury",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Luxury lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Fabric",
+        "Glass stuff",
+        "Luxury",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Luxury sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Luxury",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Luxury table",
+      "category": null,
+      "favorites": [
+        "Luxury"
+      ]
+    },
+    {
+      "name": "Magazine rack",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Complicated stuff",
+        "Containers",
+        "Gatherings",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Mailbox",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Malicious Armor",
+      "category": "Decoration",
+      "favorites": [
+        "Luxury",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Map and compass",
+      "category": "Toy",
+      "favorites": [
+        "Group Activities",
+        "Letters and words"
+      ]
+    },
+    {
+      "name": "Menu board",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Letters and words",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Metal chain",
+      "category": null,
+      "favorites": [
+        "Metal stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Metal Debris",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Metal stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Metal drum",
+      "category": "Decoration",
+      "favorites": [
+        "Construction",
+        "Containers",
+        "Metal stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Metal fragments",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Metal Powder",
+      "category": null,
+      "favorites": [
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Metallic smelting furnace",
+      "category": null,
+      "favorites": [
+        "Lots of fire"
+      ]
+    },
+    {
+      "name": "Microscope",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Glass stuff",
+        "Metal stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Microwave oven",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Mini bookcase",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Complicated stuff",
+        "Containers",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Mini generator",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Electronics",
+        "Metal stuff",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Mini plain bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Miracle Seed",
+      "category": null,
+      "favorites": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Mirror ball",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Round stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Model planet",
+      "category": "Toy",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Electronics",
+        "Metal stuff",
+        "Round stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Model space shuttle",
+      "category": "Toy",
+      "favorites": [
+        "Metal stuff",
+        "Nice breezes",
+        "Rides",
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Modern door",
+      "category": null,
+      "favorites": [
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Modern sink",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Cleanliness",
+        "Lots of water",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Mountain flowers",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Mountain flowers (pink)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Mountain flowers (purple)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Mountain flowers (red)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Mountain flowers (white)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Mt. Coronet",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Mud",
+      "category": null,
+      "favorites": [
+        "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Mug",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Munna bank",
+      "category": "Toy",
+      "favorites": [
+        "Containers",
+        "Cute stuff",
+        "Spooky stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Mushroom lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Mushroom streetlight",
+      "category": "Decoration",
+      "favorites": [
+        "Shiny stuff",
+        "Slender objects",
+        "Spooky stuff"
+      ]
+    },
+    {
+      "name": "Music mat (Fa)",
+      "category": "Toy",
+      "favorites": [
+        "Noisy stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Music mat (High do)",
+      "category": "Toy",
+      "favorites": [
+        "Noisy stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Music mat (La)",
+      "category": "Toy",
+      "favorites": [
+        "Noisy stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Music mat (low do)",
+      "category": "Toy",
+      "favorites": [
+        "Noisy stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Music mat (Mi)",
+      "category": "Toy",
+      "favorites": [
+        "Noisy stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Music mat (Re)",
+      "category": "Toy",
+      "favorites": [
+        "Noisy stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Music mat (Sol)",
+      "category": "Toy",
+      "favorites": [
+        "Noisy stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Music mat (Ti)",
+      "category": "Toy",
+      "favorites": [
+        "Noisy stuff",
+        "Play spaces",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Mysterious statue",
+      "category": "Decoration",
+      "favorites": [
+        "Spooky stuff",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Mystic Water",
+      "category": null,
+      "favorites": [
+        "Lots of water"
+      ]
+    },
+    {
+      "name": "Naptime bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Newspaper",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Nonburnable garbage",
+      "category": null,
+      "favorites": [
+        "Garbage"
+      ]
+    },
+    {
+      "name": "Nonburnable garbage (outdoor)",
+      "category": null,
+      "favorites": [
+        "Garbage"
+      ]
+    },
+    {
+      "name": "Notepad",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Nugget",
+      "category": null,
+      "favorites": [
+        "Round stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Oak's Lab",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Office cabinet",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Metal stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Office chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Metal stuff",
+        "Soft stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Office desk",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Office locker",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Office shelf",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Gatherings",
+        "Glass stuff",
+        "Letters and words",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Oil lantern",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Lots of fire",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Open Book",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Orange meteor lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (aquamarine)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (beige)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (black)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (blue)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (brown)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (cyan)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (gray)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (green)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (lime)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (navy)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (orange)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (pink)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (plum)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (purple)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (red)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (rose)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (white)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paint balloon (yellow)",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Painting (landscape)",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Painting (portrait)",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Painting (still life)",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Pallet Town",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Paper Party cups",
+      "category": "Decoration",
+      "favorites": [
+        "Gatherings",
+        "Group Activities",
+        "Lots of water"
+      ]
+    },
+    {
+      "name": "Papers",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Party bunting",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric"
+      ]
+    },
+    {
+      "name": "Pencil holder",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Containers",
+        "Gatherings",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Pewter City Theme",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Photo cutout board",
+      "category": "Toy",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Gatherings",
+        "Group Activities",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Photo frame",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Group Activities",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Picnic basket",
+      "category": null,
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Fabric",
+        "Group Activities"
+      ]
+    },
+    {
+      "name": "Pikachu doll",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Pikachu sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Fabric",
+        "Group Activities",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Pink paint",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Pinwheels",
+      "category": "Toy",
+      "favorites": [
+        "Colorful stuff",
+        "Gatherings",
+        "Nice breezes",
+        "Play spaces",
+        "Spinning stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Pitcher-plant pot",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Spooky stuff",
+        "Stone stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Pizza",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Looks like food",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Plain bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Plain chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Soft stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Plain chest",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Fabric",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Plain closet",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Fabric",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Plain lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Fabric",
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Plain sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Plain stand",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Fabric",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Plain stool",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Plain table",
+      "category": null,
+      "favorites": [
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Poké Ball bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Poké Ball Chest",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Cute stuff",
+        "Metal stuff",
+        "Round stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Poké Ball lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Luxury",
+        "Round stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Poké Ball light",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Electronics",
+        "Glass stuff",
+        "Luxury",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Poké Ball Sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Group Activities",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Pokémetal",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Pokémetal fragment",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Pokémon Center",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Pokémon Gym",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Polygonal Shelf",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Cute stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Pop art bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Group Activities",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Pop art chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Pop art lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Pop art sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Fabric",
+        "Group Activities",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Pop art table",
+      "category": null,
+      "favorites": [
+        "Cute stuff"
+      ]
+    },
+    {
+      "name": "Printer",
+      "category": "Decoration",
+      "favorites": [
+        "Complicated stuff",
+        "Electronics",
+        "Glass stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Public seat",
+      "category": "Relaxation",
+      "favorites": [
+        "Blocky stuff",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Punching bag",
+      "category": "Toy",
+      "favorites": [
+        "Exercise",
+        "Fabric",
+        "Lots of dirt",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Punching game",
+      "category": "Toy",
+      "favorites": [
+        "Colorful stuff",
+        "Exercise",
+        "Play spaces",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Raichu sign",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Glass stuff",
+        "Letters and words"
+      ]
+    },
+    {
+      "name": "Rainbow Feather",
+      "category": null,
+      "favorites": [
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Rare Pokémetal fragment",
+      "category": null,
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Recycling bin",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Garbage",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Red meteor lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Red paint",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Refrigerator",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Electronics",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Repel",
+      "category": "Toy",
+      "favorites": [
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Resort bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Ocean vibes",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Resort chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Ocean vibes",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Resort hammock",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Lots of water",
+        "Ocean vibes",
+        "Soft stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Resort light",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Metal stuff",
+        "Ocean vibes",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Resort sofa",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Ocean vibes",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Resort stool",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Ocean vibes",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Ribbon cake",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Looks like food",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Ring Target",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Road to Bill",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Road to Cerulean City",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Road to Viridian City",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Robust flower",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Robust flower (blue)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Robust flower (orange)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Robust flower (purple)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Robust flower (white)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Rocket Hideout",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Room Service",
+      "category": null,
+      "favorites": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "Rope",
+      "category": null,
+      "favorites": [
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Rose Tower",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Route 10 (Unova)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Route 209 (Day)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Rowlet clock",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Sail Fossil",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Sandbags",
+      "category": "Decoration",
+      "favorites": [
+        "Construction",
+        "Fabric",
+        "Gatherings",
+        "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Sandbox",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Group Activities",
+        "Lots of dirt",
+        "Play spaces"
+      ]
+    },
+    {
+      "name": "Sandwiches",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Gatherings",
+        "Looks like food"
+      ]
+    },
+    {
+      "name": "Sash window",
+      "category": null,
+      "favorites": [
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Science experiment",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Gatherings",
+        "Glass stuff",
+        "Letters and words",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Sea glass fragments",
+      "category": null,
+      "favorites": [
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Seashore flowers",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Seashore flowers (blue)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Seashore flowers (orange)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Seashore flowers (white)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Seashore flowers (yellow)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Security camera",
+      "category": null,
+      "favorites": [
+        "Electronics"
+      ]
+    },
+    {
+      "name": "Seedot Lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Lots of nature",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Shaved ice",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Looks like food",
+        "Lots of water"
+      ]
+    },
+    {
+      "name": "Shell lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Shield Fossil (body)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Shield Fossil (Head)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Shield Fossil (tail)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Ship's Wheel",
+      "category": "Toy",
+      "favorites": [
+        "Ocean vibes",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Shower",
+      "category": "Toy",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Metal stuff",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Sign",
+      "category": "Decoration",
+      "favorites": [
+        "Letters and words",
+        "Symbols",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Signpost",
+      "category": "Decoration",
+      "favorites": [
+        "Complicated stuff",
+        "Letters and words",
+        "Metal stuff",
+        "Shiny stuff",
+        "Stone stuff",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Silk Scarf",
+      "category": null,
+      "favorites": [
+        "Fabric"
+      ]
+    },
+    {
+      "name": "Silph Co.",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Silver Bottle Cap",
+      "category": null,
+      "favorites": [
+        "Round stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Silver Feather",
+      "category": null,
+      "favorites": [
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Silver Powder",
+      "category": null,
+      "favorites": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Simple cushion",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Sink",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Cleanliness",
+        "Lots of water",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Skull Fossil",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Skyland flowers",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Skyland flowers (blue)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Skyland flowers (orange)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Skyland flowers (pink)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Skyland flowers (yellow)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Sleeping bag",
+      "category": "Relaxation",
+      "favorites": [
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Slender candle",
+      "category": "Decoration",
+      "favorites": [
+        "Lots of fire",
+        "Slender objects",
+        "Spooky stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Slide",
+      "category": "Toy",
+      "favorites": [
+        "Group Activities",
+        "Play spaces",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Small garbage can",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Garbage",
+        "Metal stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Small Lost Relic",
+      "category": null,
+      "favorites": [
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Small stage",
+      "category": "Toy",
+      "favorites": [
+        "Group Activities",
+        "Metal stuff",
+        "Play spaces",
+        "Round stuff",
+        "Spinning stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Small vase",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Pretty flowers",
+        "Slender objects",
+        "Stone stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Smelting furnace",
+      "category": null,
+      "favorites": [
+        "Lots of fire"
+      ]
+    },
+    {
+      "name": "Snowbelle City",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Soda float",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Looks like food",
+        "Lots of water"
+      ]
+    },
+    {
+      "name": "Soft Sand",
+      "category": null,
+      "favorites": [
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Soft seat",
+      "category": "Relaxation",
+      "favorites": [
+        "Blocky stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Sootopolis City",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "South Province",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Spaceship",
+      "category": "Toy",
+      "favorites": [
+        "Glass stuff",
+        "Metal stuff",
+        "Rides",
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Spacesuit",
+      "category": "Toy",
+      "favorites": [
+        "Complicated stuff",
+        "Glass stuff",
+        "Metal stuff",
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Speaker",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Noisy stuff"
+      ]
+    },
+    {
+      "name": "Spectator chair",
+      "category": "Relaxation",
+      "favorites": [
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Spell Tag",
+      "category": null,
+      "favorites": [
+        "Spooky stuff"
+      ]
+    },
+    {
+      "name": "Spotlight",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Sprinkler",
+      "category": "Toy",
+      "favorites": [
+        "Lots of water",
+        "Metal stuff",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Squishy clay",
+      "category": null,
+      "favorites": [
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Stained-glass window (lower)",
+      "category": null,
+      "favorites": [
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Stained-glass window (middle)",
+      "category": null,
+      "favorites": [
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Stained-glass window (upper)",
+      "category": null,
+      "favorites": [
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Standing mic",
+      "category": "Toy",
+      "favorites": [
+        "Electronics",
+        "Group Activities",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Star Piece",
+      "category": null,
+      "favorites": [
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Stardust",
+      "category": null,
+      "favorites": [
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Step stool",
+      "category": "Toy",
+      "favorites": [
+        "Metal stuff",
+        "Rides"
+      ]
+    },
+    {
+      "name": "Stone",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone bench",
+      "category": "Relaxation",
+      "favorites": [
+        "Group Activities",
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone brick wall",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone brick wall (wallpaper)",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone debris",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone fireplace",
+      "category": "Relaxation",
+      "favorites": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Hard stuff",
+        "Luxury",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone flooring",
+      "category": "Road",
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone flooring (wallpaper)",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone fragments",
+      "category": null,
+      "favorites": [
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Stone hipped roof",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone pillar (lower)",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone pillar (middle)",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone pillar (upper)",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone roof decoration",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone roof valley",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone steps",
+      "category": "Road",
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone table",
+      "category": null,
+      "favorites": [
+        "Hard stuff"
+      ]
+    },
+    {
+      "name": "Stone tiling",
+      "category": "Road",
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Stone tiling (wallpaper)",
+      "category": null,
+      "favorites": [
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Storage box",
+      "category": null,
+      "favorites": [
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Straw bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Lots of nature",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Straw stool",
+      "category": "Relaxation",
+      "favorites": [
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Straw table",
+      "category": null,
+      "favorites": [
+        "Lots of nature"
+      ]
+    },
+    {
+      "name": "Strength rock",
+      "category": null,
+      "favorites": [
+        "Hard stuff"
+      ]
+    },
+    {
+      "name": "String lights",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Gatherings",
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Study desk",
+      "category": null,
+      "favorites": [
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Stylish stool",
+      "category": "Relaxation",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Substitute doll",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Super Training!",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Surface light",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Table setting",
+      "category": "Decoration",
+      "favorites": [
+        "Fabric",
+        "Gatherings",
+        "Group Activities",
+        "Looks like food",
+        "Lots of water"
+      ]
+    },
+    {
+      "name": "Tablet",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Tabletop mic",
+      "category": "Toy",
+      "favorites": [
+        "Electronics",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Tall potted plant",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Lots of nature",
+        "Pretty flowers",
+        "Slender objects",
+        "Stone stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Tea set",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Gatherings",
+        "Group Activities"
+      ]
+    },
+    {
+      "name": "Team Rocket Wall Hanging",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Metal stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Television",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Letters and words",
+        "Metal stuff",
+        "Shiny stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "The Academy",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "The S.S. Anne",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Tidal Bell",
+      "category": "Toy",
+      "favorites": [
+        "Nice breezes",
+        "Noisy stuff",
+        "Round stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Tire toy",
+      "category": "Toy",
+      "favorites": [
+        "Group Activities",
+        "Play spaces",
+        "Round stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Tires",
+      "category": "Toy",
+      "favorites": [
+        "Gatherings",
+        "Round stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Title Screen",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Toilet",
+      "category": "Decoration",
+      "favorites": [
+        "Cleanliness",
+        "Electronics",
+        "Lots of water",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Torch",
+      "category": "Relaxation",
+      "favorites": [
+        "Lots of fire"
+      ]
+    },
+    {
+      "name": "Towel rack",
+      "category": "Decoration",
+      "favorites": [
+        "Cleanliness",
+        "Fabric",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Town map",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Town streetlight",
+      "category": "Decoration",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Toy blocks",
+      "category": "Toy",
+      "favorites": [
+        "Gatherings",
+        "Play spaces",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Treasure",
+      "category": "Toy",
+      "favorites": [
+        "Colorful stuff",
+        "Group Activities",
+        "Luxury",
+        "Metal stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Tundra Fossil (body)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Tundra Fossil (head)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Tundra Fossil (tail)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Twine",
+      "category": null,
+      "favorites": [
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Twisted potted plant",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Lots of nature",
+        "Pretty flowers",
+        "Slender objects",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Twisted Spoon",
+      "category": null,
+      "favorites": [
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Ultra Ruin",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Union Cave",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Utility pole",
+      "category": null,
+      "favorites": [
+        "Electronics"
+      ]
+    },
+    {
+      "name": "Vending machine",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Glass stuff",
+        "Group Activities",
+        "Metal stuff",
+        "Sharp stuff"
+      ]
+    },
+    {
+      "name": "Vermilion City Theme",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Vine rope",
+      "category": null,
+      "favorites": [
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Vine wall decoration",
+      "category": "Decoration",
+      "favorites": [
+        "Lots of nature",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Violet meteor lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Wall Calendar",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Letters and words",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Wall light",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Wall mirror",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Glass stuff",
+        "Luxury",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Wall monitor",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Letters and words",
+        "Metal stuff",
+        "Shiny stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Wall photo frame",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Wall storage box",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Wall switch",
+      "category": null,
+      "favorites": [
+        "Electronics"
+      ]
+    },
+    {
+      "name": "Wall torch",
+      "category": "Decoration",
+      "favorites": [
+        "Lots of fire",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Wall-mounted flowers",
+      "category": "Decoration",
+      "favorites": [
+        "Colorful stuff",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Washing machine",
+      "category": "Toy",
+      "favorites": [
+        "Blocky stuff",
+        "Cleanliness",
+        "Containers",
+        "Electronics",
+        "Glass stuff",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Wastepaper",
+      "category": null,
+      "favorites": [
+        "Garbage"
+      ]
+    },
+    {
+      "name": "Water basin",
+      "category": "Decoration",
+      "favorites": [
+        "Cleanliness",
+        "Colorful stuff",
+        "Lots of water",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Water pillar quarter",
+      "category": "Decoration",
+      "favorites": [
+        "Glass stuff",
+        "Lots of water",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Waterproof seat",
+      "category": "Relaxation",
+      "favorites": [
+        "Cleanliness"
+      ]
+    },
+    {
+      "name": "Weakness Policy",
+      "category": null,
+      "favorites": [
+        "Letters and words"
+      ]
+    },
+    {
+      "name": "Weather vane",
+      "category": "Toy",
+      "favorites": [
+        "Metal stuff",
+        "Nice breezes",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Wheelbarrow",
+      "category": "Decoration",
+      "favorites": [
+        "Construction",
+        "Containers",
+        "Lots of dirt",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "White paint",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt"
+      ]
+    },
+    {
+      "name": "Whiteboard",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Complicated stuff",
+        "Gatherings",
+        "Group Activities",
+        "Letters and words",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Wiggly mirror",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Glass stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Wild Area (North)",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Wildflowers",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Wildflowers (blue)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Wildflowers (orange)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Wildflowers (purple)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Wildflowers (red)",
+      "category": null,
+      "favorites": [
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Window pane",
+      "category": null,
+      "favorites": [
+        "Glass stuff"
+      ]
+    },
+    {
+      "name": "Wing fossil (body)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Wing Fossil (head)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Wing Fossil (left wing)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Wing Fossil (right wing)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Wing Fossil (tail)",
+      "category": "Decoration",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Slender objects",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Wire",
+      "category": null,
+      "favorites": [
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Wireless power transmitter",
+      "category": null,
+      "favorites": [
+        "Electronics"
+      ]
+    },
+    {
+      "name": "Wireless power-transmitter switch",
+      "category": null,
+      "favorites": [
+        "Electronics"
+      ]
+    },
+    {
+      "name": "Wobbuffet Wobbler",
+      "category": "Toy",
+      "favorites": [
+        "Cute stuff",
+        "Exercise",
+        "Play spaces",
+        "Round stuff",
+        "Strange stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Wooden Bed",
+      "category": "Relaxation",
+      "favorites": [
+        "Group Activities",
+        "Lots of nature",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Wooden bench",
+      "category": "Relaxation",
+      "favorites": [
+        "Group Activities"
+      ]
+    },
+    {
+      "name": "Wooden birdhouse",
+      "category": "Decoration",
+      "favorites": [
+        "Containers",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Wooden crate",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Wooden plate",
+      "category": null,
+      "favorites": [
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Wooden stool",
+      "category": "Relaxation",
+      "favorites": [
+        "Blocky stuff"
+      ]
+    },
+    {
+      "name": "Worn wooden crate",
+      "category": "Decoration",
+      "favorites": [
+        "Blocky stuff",
+        "Containers",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Wreath",
+      "category": "Decoration",
+      "favorites": [
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Wyndon",
+      "category": null,
+      "favorites": [
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Yellow meteor lamp",
+      "category": "Decoration",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Yellow paint",
+      "category": null,
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt"
+      ]
+    }
+  ],
+  "pokes": [
+    {
+      "name": "Bulbasaur",
+      "number": 1,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Lots of nature",
+        "Lots of water",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Hoppip",
+      "number": 1,
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Nice breezes",
+        "Pretty flowers",
+        "Soft stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Ivysaur",
+      "number": 2,
+      "habitat": "Bright",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Skiploom",
+      "number": 2,
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Nice breezes",
+        "Pretty flowers",
+        "Soft stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Jumpluff",
+      "number": 3,
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Nice breezes",
+        "Pretty flowers",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Sableye",
+      "number": 3,
+      "habitat": "Dark",
+      "favorites": [
+        "Looks like food",
+        "Luxury",
+        "Shiny stuff",
+        "Spooky stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Venusaur",
+      "number": 3,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Lots of nature",
+        "Luxury",
+        "Pretty flowers",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Charmander",
+      "number": 4,
+      "habitat": "Warm",
+      "favorites": [
+        "Exercise",
+        "Group Activities",
+        "Hard stuff",
+        "Lots of fire",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Charmeleon",
+      "number": 5,
+      "habitat": "Warm",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Lots of fire",
+        "Rides",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Charizard",
+      "number": 6,
+      "habitat": "Warm",
+      "favorites": [
+        "Exercise",
+        "Lots of fire",
+        "Luxury",
+        "Nice breezes",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Squirtle",
+      "number": 7,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Group Activities",
+        "Healing",
+        "Lots of water"
+      ]
+    },
+    {
+      "name": "Wartortle",
+      "number": 8,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Exercise",
+        "Hard stuff",
+        "Healing",
+        "Lots of water"
+      ]
+    },
+    {
+      "name": "Blastoise",
+      "number": 9,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Exercise",
+        "Healing",
+        "Lots of water",
+        "Luxury"
+      ]
+    },
+    {
+      "name": "Pidgey",
+      "number": 10,
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Nice breezes",
+        "Play spaces",
+        "Soft stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Pidgeotto",
+      "number": 11,
+      "habitat": "Bright",
+      "favorites": [
+        "Looks like food",
+        "Lots of nature",
+        "Nice breezes",
+        "Soft stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Pidgeot",
+      "number": 12,
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Luxury",
+        "Nice breezes",
+        "Soft stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Oddish",
+      "number": 13,
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of dirt",
+        "Lots of nature",
+        "Lots of water",
+        "Pretty flowers",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Gloom",
+      "number": 14,
+      "habitat": "Humid",
+      "favorites": [
+        "Garbage",
+        "Lots of dirt",
+        "Lots of nature",
+        "Pretty flowers",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Vileplume",
+      "number": 15,
+      "habitat": "Humid",
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt",
+        "Lots of nature",
+        "Pretty flowers",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Bellossom",
+      "number": 16,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Lots of nature",
+        "Noisy stuff",
+        "Play spaces",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Paras",
+      "number": 17,
+      "habitat": "Humid",
+      "favorites": [
+        "Looks like food",
+        "Lots of dirt",
+        "Lots of nature",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Parasect",
+      "number": 18,
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of dirt",
+        "Lots of nature",
+        "Strange stuff",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Venonat",
+      "number": 19,
+      "habitat": "Bright",
+      "favorites": [
+        "Complicated stuff",
+        "Letters and words",
+        "Lots of nature",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Venomoth",
+      "number": 20,
+      "habitat": "Bright",
+      "favorites": [
+        "Lots of nature",
+        "Nice breezes",
+        "Pretty flowers",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Bellsprout",
+      "number": 21,
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of dirt",
+        "Lots of nature",
+        "Lots of water",
+        "Pretty flowers",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Weepinbell",
+      "number": 22,
+      "habitat": "Humid",
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt",
+        "Lots of nature",
+        "Pretty flowers",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Victreebel",
+      "number": 23,
+      "habitat": "Humid",
+      "favorites": [
+        "Colorful stuff",
+        "Lots of dirt",
+        "Lots of nature",
+        "Pretty flowers",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Slowpoke",
+      "number": 24,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Soft stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Slowbro",
+      "number": 25,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Group Activities",
+        "Lots of water",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Slowking",
+      "number": 26,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Group Activities",
+        "Lots of water",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Magnemite",
+      "number": 27,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Group Activities",
+        "Hard stuff",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Magneton",
+      "number": 28,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Gatherings",
+        "Group Activities",
+        "Metal stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Magnezone",
+      "number": 29,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Gatherings",
+        "Hard stuff",
+        "Luxury",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Onix",
+      "number": 30,
+      "habitat": "Dry",
+      "favorites": [
+        "Blocky stuff",
+        "Exercise",
+        "Lots of dirt",
+        "Slender objects",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Steelix",
+      "number": 31,
+      "habitat": "Dry",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Metal stuff",
+        "Slender objects",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Cubone",
+      "number": 32,
+      "habitat": "Dry",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Group Activities",
+        "Lots of dirt",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Marowak",
+      "number": 33,
+      "habitat": "Dry",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Lots of dirt",
+        "Luxury",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Tyrogue",
+      "number": 34,
+      "habitat": "Bright",
+      "favorites": [
+        "Exercise",
+        "Fabric",
+        "Group Activities",
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Hitmonlee",
+      "number": 35,
+      "habitat": "Bright",
+      "favorites": [
+        "Exercise",
+        "Fabric",
+        "Group Activities",
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Hitmonchan",
+      "number": 36,
+      "habitat": "Bright",
+      "favorites": [
+        "Exercise",
+        "Fabric",
+        "Group Activities",
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Hitmontop",
+      "number": 37,
+      "habitat": "Bright",
+      "favorites": [
+        "Exercise",
+        "Fabric",
+        "Group Activities",
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Koffing",
+      "number": 38,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Garbage",
+        "Gatherings",
+        "Soft stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Weezing",
+      "number": 39,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Garbage",
+        "Gatherings",
+        "Soft stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Tangela",
+      "number": 40,
+      "habitat": "Bright",
+      "favorites": [
+        "Gatherings",
+        "Lots of nature",
+        "Lots of water",
+        "Pretty flowers",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Professor Tangrowth",
+      "number": 41,
+      "habitat": "Humid",
+      "favorites": [
+        "Complicated stuff",
+        "Group Activities",
+        "Letters and words",
+        "Lots of nature",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Tangrowth",
+      "number": 41,
+      "habitat": "Humid",
+      "favorites": [
+        "Gatherings",
+        "Lots of nature",
+        "Lots of water",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Scyther",
+      "number": 42,
+      "habitat": "Bright",
+      "favorites": [
+        "Exercise",
+        "Lots of nature",
+        "Nice breezes",
+        "Sharp stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Scizor",
+      "number": 43,
+      "habitat": "Bright",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Lots of nature",
+        "Metal stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Pinsir",
+      "number": 44,
+      "habitat": "Bright",
+      "favorites": [
+        "Exercise",
+        "Lots of nature",
+        "Pretty flowers",
+        "Sharp stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Magikarp",
+      "number": 45,
+      "habitat": "Humid",
+      "favorites": [
+        "Group Activities",
+        "Lots of water",
+        "Ocean vibes",
+        "Rides",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Gyarados",
+      "number": 46,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Nice breezes",
+        "Ocean vibes",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Hoothoot",
+      "number": 48,
+      "habitat": "Dark",
+      "favorites": [
+        "Fabric",
+        "Nice breezes",
+        "Soft stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Noctowl",
+      "number": 49,
+      "habitat": "Dark",
+      "favorites": [
+        "Containers",
+        "Letters and words",
+        "Nice breezes",
+        "Soft stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Heracross",
+      "number": 50,
+      "habitat": "Bright",
+      "favorites": [
+        "Exercise",
+        "Looks like food",
+        "Lots of nature",
+        "Pretty flowers",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Volbeat",
+      "number": 51,
+      "habitat": "Dark",
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Lots of nature",
+        "Shiny stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Illumise",
+      "number": 52,
+      "habitat": "Dark",
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Lots of nature",
+        "Shiny stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Gulpin",
+      "number": 53,
+      "habitat": "Humid",
+      "favorites": [
+        "Colorful stuff",
+        "Containers",
+        "Cute stuff",
+        "Looks like food",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Swalot",
+      "number": 54,
+      "habitat": "Humid",
+      "favorites": [
+        "Colorful stuff",
+        "Containers",
+        "Garbage",
+        "Looks like food",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Cacnea",
+      "number": 55,
+      "habitat": "Dry",
+      "favorites": [
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Round stuff",
+        "Sharp stuff"
+      ]
+    },
+    {
+      "name": "Cacturne",
+      "number": 56,
+      "habitat": "Dry",
+      "favorites": [
+        "Lots of nature",
+        "Luxury",
+        "Nice breezes",
+        "Sharp stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Combee",
+      "number": 57,
+      "habitat": "Bright",
+      "favorites": [
+        "Gatherings",
+        "Group Activities",
+        "Lots of nature",
+        "Nice breezes",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Vespiquen",
+      "number": 58,
+      "habitat": "Bright",
+      "favorites": [
+        "Complicated stuff",
+        "Gatherings",
+        "Lots of nature",
+        "Nice breezes",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Shellos",
+      "number": 59,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Colorful stuff",
+        "Containers",
+        "Lots of water",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Shellos East Sea",
+      "number": 59,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Colorful stuff",
+        "Containers",
+        "Lots of water",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Gastrodon",
+      "number": 60,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Containers",
+        "Lots of dirt",
+        "Lots of water",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Gastrodon East Sea",
+      "number": 60,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Containers",
+        "Lots of dirt",
+        "Lots of water",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Drifloon",
+      "number": 61,
+      "habitat": "Warm",
+      "favorites": [
+        "Cute stuff",
+        "Nice breezes",
+        "Round stuff",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Drifblim",
+      "number": 62,
+      "habitat": "Warm",
+      "favorites": [
+        "Nice breezes",
+        "Spinning stuff",
+        "Spooky stuff",
+        "Strange stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Drilbur",
+      "number": 63,
+      "habitat": "Dark",
+      "favorites": [
+        "Lots of dirt",
+        "Lots of nature",
+        "Sharp stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Excadrill",
+      "number": 64,
+      "habitat": "Dark",
+      "favorites": [
+        "Exercise",
+        "Lots of dirt",
+        "Metal stuff",
+        "Sharp stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Timburr",
+      "number": 65,
+      "habitat": "Bright",
+      "favorites": [
+        "Blocky stuff",
+        "Construction",
+        "Exercise",
+        "Slender objects",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Gurdurr",
+      "number": 66,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Group Activities",
+        "Metal stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Conkeldurr",
+      "number": 67,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Group Activities",
+        "Slender objects",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Litwick",
+      "number": 68,
+      "habitat": "Warm",
+      "favorites": [
+        "Blocky stuff",
+        "Lots of fire",
+        "Spooky stuff",
+        "Strange stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Lampent",
+      "number": 69,
+      "habitat": "Warm",
+      "favorites": [
+        "Containers",
+        "Lots of fire",
+        "Spooky stuff",
+        "Strange stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Chandelure",
+      "number": 70,
+      "habitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Spooky stuff",
+        "Strange stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Axew",
+      "number": 71,
+      "habitat": "Dark",
+      "favorites": [
+        "Hard stuff",
+        "Lots of dirt",
+        "Lots of fire",
+        "Luxury",
+        "Sharp stuff"
+      ]
+    },
+    {
+      "name": "Fraxure",
+      "number": 72,
+      "habitat": "Dark",
+      "favorites": [
+        "Exercise",
+        "Lots of dirt",
+        "Lots of fire",
+        "Luxury",
+        "Sharp stuff"
+      ]
+    },
+    {
+      "name": "Haxorus",
+      "number": 73,
+      "habitat": "Dark",
+      "favorites": [
+        "Exercise",
+        "Lots of dirt",
+        "Lots of fire",
+        "Luxury",
+        "Sharp stuff"
+      ]
+    },
+    {
+      "name": "Goomy",
+      "number": 74,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of nature",
+        "Lots of water",
+        "Luxury"
+      ]
+    },
+    {
+      "name": "Sliggoo",
+      "number": 75,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Luxury",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Goodra",
+      "number": 76,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Exercise",
+        "Lots of water",
+        "Luxury"
+      ]
+    },
+    {
+      "name": "Cramorant",
+      "number": 77,
+      "habitat": "Humid",
+      "favorites": [
+        "Looks like food",
+        "Lots of water",
+        "Nice breezes",
+        "Ocean vibes",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Pichu",
+      "number": 78,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Fabric",
+        "Glass stuff",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Peakychu",
+      "number": 79,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Healing",
+        "Letters and words"
+      ]
+    },
+    {
+      "name": "Pikachu",
+      "number": 79,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Rides",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Raichu",
+      "number": 80,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Play spaces",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Zubat",
+      "number": 81,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Nice breezes",
+        "Spooky stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Golbat",
+      "number": 82,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Nice breezes",
+        "Spooky stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Crobat",
+      "number": 83,
+      "habitat": "Dark",
+      "favorites": [
+        "Garbage",
+        "Nice breezes",
+        "Spooky stuff",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Meowth",
+      "number": 84,
+      "habitat": "Cool",
+      "favorites": [
+        "Containers",
+        "Glass stuff",
+        "Group Activities",
+        "Luxury",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Persian",
+      "number": 85,
+      "habitat": "Cool",
+      "favorites": [
+        "Containers",
+        "Group Activities",
+        "Luxury",
+        "Shiny stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Psyduck",
+      "number": 86,
+      "habitat": "Humid",
+      "favorites": [
+        "Complicated stuff",
+        "Lots of water",
+        "Ocean vibes",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Golduck",
+      "number": 87,
+      "habitat": "Humid",
+      "favorites": [
+        "Complicated stuff",
+        "Lots of water",
+        "Ocean vibes",
+        "Sharp stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Growlithe",
+      "number": 88,
+      "habitat": "Warm",
+      "favorites": [
+        "Letters and words",
+        "Lots of fire",
+        "Nice breezes",
+        "Pretty flowers",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Arcanine",
+      "number": 89,
+      "habitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Nice breezes",
+        "Stone stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Farfetch'd",
+      "number": 90,
+      "habitat": "Warm",
+      "favorites": [
+        "Exercise",
+        "Nice breezes",
+        "Slender objects",
+        "Soft stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Grimer",
+      "number": 91,
+      "habitat": "Dark",
+      "favorites": [
+        "Containers",
+        "Garbage",
+        "Gatherings",
+        "Shiny stuff",
+        "Spooky stuff"
+      ]
+    },
+    {
+      "name": "Muk",
+      "number": 92,
+      "habitat": "Dark",
+      "favorites": [
+        "Colorful stuff",
+        "Garbage",
+        "Gatherings",
+        "Shiny stuff",
+        "Spooky stuff"
+      ]
+    },
+    {
+      "name": "Gastly",
+      "number": 93,
+      "habitat": "Dark",
+      "favorites": [
+        "Containers",
+        "Garbage",
+        "Group Activities",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Haunter",
+      "number": 94,
+      "habitat": "Dark",
+      "favorites": [
+        "Garbage",
+        "Group Activities",
+        "Spooky stuff",
+        "Strange stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Gengar",
+      "number": 95,
+      "habitat": "Dark",
+      "favorites": [
+        "Garbage",
+        "Group Activities",
+        "Rides",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Voltorb",
+      "number": 96,
+      "habitat": "Bright",
+      "favorites": [
+        "Colorful stuff",
+        "Electronics",
+        "Round stuff",
+        "Shiny stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Electrode",
+      "number": 97,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Play spaces",
+        "Round stuff",
+        "Shiny stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Exeggcute",
+      "number": 98,
+      "habitat": "Bright",
+      "favorites": [
+        "Gatherings",
+        "Group Activities",
+        "Lots of nature",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Exeggutor",
+      "number": 99,
+      "habitat": "Bright",
+      "favorites": [
+        "Gatherings",
+        "Lots of nature",
+        "Strange stuff",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Happiny",
+      "number": 100,
+      "habitat": "Bright",
+      "favorites": [
+        "Containers",
+        "Fabric",
+        "Healing",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Chansey",
+      "number": 101,
+      "habitat": "Bright",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Healing",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Blissey",
+      "number": 102,
+      "habitat": "Bright",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Healing",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Elekid",
+      "number": 103,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Round stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Electabuzz",
+      "number": 104,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Exercise",
+        "Glass stuff",
+        "Lots of fire",
+        "Sharp stuff"
+      ]
+    },
+    {
+      "name": "Electivire",
+      "number": 105,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Exercise",
+        "Glass stuff",
+        "Hard stuff",
+        "Lots of fire"
+      ]
+    },
+    {
+      "name": "Lapras",
+      "number": 106,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Ocean vibes",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Munchlax",
+      "number": 107,
+      "habitat": "Warm",
+      "favorites": [
+        "Group Activities",
+        "Looks like food",
+        "Lots of nature",
+        "Soft stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Mosslax",
+      "number": 108,
+      "habitat": "Bright",
+      "favorites": [
+        "Fabric",
+        "Looks like food",
+        "Soft stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Snorlax",
+      "number": 108,
+      "habitat": "Warm",
+      "favorites": [
+        "Fabric",
+        "Looks like food",
+        "Rides",
+        "Soft stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Spinarak",
+      "number": 109,
+      "habitat": "Humid",
+      "favorites": [
+        "Colorful stuff",
+        "Garbage",
+        "Lots of nature",
+        "Rides",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Ariados",
+      "number": 110,
+      "habitat": "Humid",
+      "favorites": [
+        "Colorful stuff",
+        "Garbage",
+        "Lots of nature",
+        "Rides",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Mareep",
+      "number": 111,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Fabric",
+        "Glass stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Flaaffy",
+      "number": 112,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Rides",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Ampharos",
+      "number": 113,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Pretty flowers",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Azurill",
+      "number": 114,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Healing",
+        "Lots of water",
+        "Rides"
+      ]
+    },
+    {
+      "name": "Marill",
+      "number": 115,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Lots of water",
+        "Round stuff",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Azumarill",
+      "number": 116,
+      "habitat": "Humid",
+      "favorites": [
+        "Construction",
+        "Cute stuff",
+        "Lots of water",
+        "Symbols",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Paldean Wooper",
+      "number": 117,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Garbage",
+        "Group Activities",
+        "Lots of dirt",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Clodsire",
+      "number": 118,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Garbage",
+        "Lots of dirt",
+        "Lots of water",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Smeargle",
+      "number": 119,
+      "habitat": "Bright",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric",
+        "Shiny stuff",
+        "Soft stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Torchic",
+      "number": 120,
+      "habitat": "Warm",
+      "favorites": [
+        "Containers",
+        "Cute stuff",
+        "Lots of fire",
+        "Pretty flowers",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Combusken",
+      "number": 121,
+      "habitat": "Warm",
+      "favorites": [
+        "Construction",
+        "Containers",
+        "Exercise",
+        "Lots of fire",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Blaziken",
+      "number": 122,
+      "habitat": "Warm",
+      "favorites": [
+        "Construction",
+        "Containers",
+        "Exercise",
+        "Lots of fire",
+        "Luxury"
+      ]
+    },
+    {
+      "name": "Wingull",
+      "number": 123,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Nice breezes",
+        "Ocean vibes",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Pelipper",
+      "number": 124,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Nice breezes",
+        "Ocean vibes",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Makuhita",
+      "number": 125,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Fabric",
+        "Round stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Hariyama",
+      "number": 126,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Fabric",
+        "Rides",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Absol",
+      "number": 127,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Exercise",
+        "Letters and words",
+        "Nice breezes",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Piplup",
+      "number": 128,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Containers",
+        "Lots of water",
+        "Nice breezes",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Prinplup",
+      "number": 129,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Containers",
+        "Lots of water",
+        "Nice breezes",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Empoleon",
+      "number": 130,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Letters and words",
+        "Lots of water",
+        "Metal stuff",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Audino",
+      "number": 131,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Healing",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Trubbish",
+      "number": 132,
+      "habitat": "Humid",
+      "favorites": [
+        "Complicated stuff",
+        "Construction",
+        "Garbage",
+        "Gatherings",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Garbodor",
+      "number": 133,
+      "habitat": "Humid",
+      "favorites": [
+        "Complicated stuff",
+        "Containers",
+        "Garbage",
+        "Gatherings",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Zorua",
+      "number": 134,
+      "habitat": "Dark",
+      "favorites": [
+        "Cute stuff",
+        "Glass stuff",
+        "Group Activities",
+        "Luxury",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Zoroark",
+      "number": 135,
+      "habitat": "Dark",
+      "favorites": [
+        "Glass stuff",
+        "Group Activities",
+        "Luxury",
+        "Shiny stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Minccino",
+      "number": 136,
+      "habitat": "Bright",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Fabric",
+        "Rides",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Cinccino",
+      "number": 137,
+      "habitat": "Bright",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Fabric",
+        "Rides",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Grubbin",
+      "number": 138,
+      "habitat": "Bright",
+      "favorites": [
+        "Containers",
+        "Electronics",
+        "Lots of dirt",
+        "Lots of nature",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Charjabug",
+      "number": 139,
+      "habitat": "Bright",
+      "favorites": [
+        "Blocky stuff",
+        "Electronics",
+        "Glass stuff",
+        "Lots of nature",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Vikavolt",
+      "number": 140,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Exercise",
+        "Glass stuff",
+        "Lots of nature",
+        "Nice breezes"
+      ]
+    },
+    {
+      "name": "Mimikyu",
+      "number": 141,
+      "habitat": "Dark",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Fabric",
+        "Group Activities",
+        "Spooky stuff"
+      ]
+    },
+    {
+      "name": "Pawmi",
+      "number": 142,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Pawmo",
+      "number": 143,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Exercise",
+        "Glass stuff",
+        "Group Activities",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Pawmot",
+      "number": 144,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Exercise",
+        "Group Activities",
+        "Healing",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Tatsugiri Curly Form",
+      "number": 145,
+      "habitat": "Humid",
+      "favorites": [
+        "Gatherings",
+        "Group Activities",
+        "Lots of water",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Tatsugiri Droopy Form",
+      "number": 145,
+      "habitat": "Humid",
+      "favorites": [
+        "Blocky stuff",
+        "Group Activities",
+        "Lots of water",
+        "Ocean vibes",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Tatsugiri Stretchy Form",
+      "number": 145,
+      "habitat": "Humid",
+      "favorites": [
+        "Containers",
+        "Group Activities",
+        "Letters and words",
+        "Lots of water",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Ekans",
+      "number": 146,
+      "habitat": "Dark",
+      "favorites": [
+        "Garbage",
+        "Lots of nature",
+        "Slender objects",
+        "Spinning stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Arbok",
+      "number": 147,
+      "habitat": "Dark",
+      "favorites": [
+        "Garbage",
+        "Lots of nature",
+        "Slender objects",
+        "Spinning stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Cleffa",
+      "number": 148,
+      "habitat": "Dark",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Healing",
+        "Rides",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Clefairy",
+      "number": 149,
+      "habitat": "Dark",
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Healing",
+        "Play spaces",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Clefable",
+      "number": 150,
+      "habitat": "Dark",
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Healing",
+        "Play spaces",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Igglybuff",
+      "number": 151,
+      "habitat": "Warm",
+      "favorites": [
+        "Cute stuff",
+        "Healing",
+        "Noisy stuff",
+        "Play spaces",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Jigglypuff",
+      "number": 152,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Healing",
+        "Play spaces",
+        "Soft stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Wigglytuff",
+      "number": 153,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Healing",
+        "Play spaces",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Diglett",
+      "number": 154,
+      "habitat": "Dark",
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Lots of dirt",
+        "Play spaces",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Dugtrio",
+      "number": 155,
+      "habitat": "Dark",
+      "favorites": [
+        "Gatherings",
+        "Group Activities",
+        "Lots of dirt",
+        "Play spaces",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Machop",
+      "number": 156,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Group Activities",
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Machoke",
+      "number": 157,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Group Activities",
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Machamp",
+      "number": 158,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Group Activities",
+        "Hard stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Geodude",
+      "number": 159,
+      "habitat": "Dark",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Round stuff",
+        "Spinning stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Graveler",
+      "number": 160,
+      "habitat": "Dark",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Round stuff",
+        "Spinning stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Golem",
+      "number": 161,
+      "habitat": "Dark",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Round stuff",
+        "Spinning stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Magby",
+      "number": 162,
+      "habitat": "Warm",
+      "favorites": [
+        "Cute stuff",
+        "Lots of fire",
+        "Stone stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Magmar",
+      "number": 163,
+      "habitat": "Warm",
+      "favorites": [
+        "Electronics",
+        "Exercise",
+        "Hard stuff",
+        "Lots of fire",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Magmortar",
+      "number": 164,
+      "habitat": "Warm",
+      "favorites": [
+        "Electronics",
+        "Exercise",
+        "Hard stuff",
+        "Lots of fire",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Bonsly",
+      "number": 165,
+      "habitat": "Dry",
+      "favorites": [
+        "Hard stuff",
+        "Lots of nature",
+        "Round stuff",
+        "Stone stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Sudowoodo",
+      "number": 166,
+      "habitat": "Dry",
+      "favorites": [
+        "Hard stuff",
+        "Lots of nature",
+        "Stone stuff",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Murkrow",
+      "number": 167,
+      "habitat": "Dark",
+      "favorites": [
+        "Fabric",
+        "Group Activities",
+        "Luxury",
+        "Nice breezes",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Honchkrow",
+      "number": 168,
+      "habitat": "Dark",
+      "favorites": [
+        "Glass stuff",
+        "Letters and words",
+        "Nice breezes",
+        "Shiny stuff",
+        "Spooky stuff"
+      ]
+    },
+    {
+      "name": "Larvitar",
+      "number": 169,
+      "habitat": "Dark",
+      "favorites": [
+        "Looks like food",
+        "Lots of dirt",
+        "Luxury",
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Pupitar",
+      "number": 170,
+      "habitat": "Dark",
+      "favorites": [
+        "Hard stuff",
+        "Luxury",
+        "Shiny stuff",
+        "Stone stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Tyranitar",
+      "number": 171,
+      "habitat": "Dark",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Luxury",
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Lotad",
+      "number": 172,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Containers",
+        "Lots of nature",
+        "Lots of water",
+        "Noisy stuff"
+      ]
+    },
+    {
+      "name": "Lombre",
+      "number": 173,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Containers",
+        "Lots of nature",
+        "Lots of water",
+        "Noisy stuff"
+      ]
+    },
+    {
+      "name": "Ludicolo",
+      "number": 174,
+      "habitat": "Humid",
+      "favorites": [
+        "Containers",
+        "Lots of nature",
+        "Lots of water",
+        "Noisy stuff",
+        "Play spaces"
+      ]
+    },
+    {
+      "name": "Mawile",
+      "number": 175,
+      "habitat": "Bright",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Group Activities",
+        "Looks like food",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Torkoal",
+      "number": 176,
+      "habitat": "Warm",
+      "favorites": [
+        "Hard stuff",
+        "Lots of fire",
+        "Metal stuff",
+        "Stone stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Kricketot",
+      "number": 177,
+      "habitat": "Dark",
+      "favorites": [
+        "Colorful stuff",
+        "Lots of nature",
+        "Noisy stuff",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Kricketune",
+      "number": 178,
+      "habitat": "Dark",
+      "favorites": [
+        "Colorful stuff",
+        "Lots of nature",
+        "Noisy stuff",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Chatot",
+      "number": 179,
+      "habitat": "Warm",
+      "favorites": [
+        "Fabric",
+        "Nice breezes",
+        "Noisy stuff",
+        "Play spaces",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Riolu",
+      "number": 180,
+      "habitat": "Dark",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Fabric",
+        "Gatherings",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Lucario",
+      "number": 181,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Construction",
+        "Exercise",
+        "Healing",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Stereo Rotom",
+      "number": 182,
+      "habitat": "Bright",
+      "favorites": [
+        "Blocky stuff",
+        "Glass stuff",
+        "Group Activities",
+        "Noisy stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Larvesta",
+      "number": 183,
+      "habitat": "Dry",
+      "favorites": [
+        "Lots of fire",
+        "Lots of nature",
+        "Sharp stuff",
+        "Symbols",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Volcarona",
+      "number": 184,
+      "habitat": "Dry",
+      "favorites": [
+        "Letters and words",
+        "Lots of fire",
+        "Lots of nature",
+        "Symbols",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Rowlet",
+      "number": 185,
+      "habitat": "Dark",
+      "favorites": [
+        "Containers",
+        "Lots of nature",
+        "Nice breezes",
+        "Spinning stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Dartrix",
+      "number": 186,
+      "habitat": "Dark",
+      "favorites": [
+        "Cleanliness",
+        "Lots of nature",
+        "Nice breezes",
+        "Slender objects",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Decidueye",
+      "number": 187,
+      "habitat": "Dark",
+      "favorites": [
+        "Letters and words",
+        "Lots of nature",
+        "Nice breezes",
+        "Spooky stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Scorbunny",
+      "number": 188,
+      "habitat": "Warm",
+      "favorites": [
+        "Group Activities",
+        "Lots of fire",
+        "Sharp stuff",
+        "Soft stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Raboot",
+      "number": 189,
+      "habitat": "Warm",
+      "favorites": [
+        "Containers",
+        "Group Activities",
+        "Lots of fire",
+        "Play spaces",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Cinderace",
+      "number": 190,
+      "habitat": "Warm",
+      "favorites": [
+        "Group Activities",
+        "Lots of fire",
+        "Play spaces",
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Skwovet",
+      "number": 191,
+      "habitat": "Warm",
+      "favorites": [
+        "Looks like food",
+        "Round stuff",
+        "Soft stuff",
+        "Watching stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Greedent",
+      "number": 192,
+      "habitat": "Warm",
+      "favorites": [
+        "Group Activities",
+        "Looks like food",
+        "Luxury",
+        "Metal stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Rolycoly",
+      "number": 193,
+      "habitat": "Warm",
+      "favorites": [
+        "Hard stuff",
+        "Lots of fire",
+        "Metal stuff",
+        "Rides",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Carkol",
+      "number": 194,
+      "habitat": "Warm",
+      "favorites": [
+        "Hard stuff",
+        "Lots of fire",
+        "Metal stuff",
+        "Rides",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Coalossal",
+      "number": 195,
+      "habitat": "Warm",
+      "favorites": [
+        "Hard stuff",
+        "Lots of fire",
+        "Metal stuff",
+        "Rides",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Toxel",
+      "number": 196,
+      "habitat": "Humid",
+      "favorites": [
+        "Electronics",
+        "Garbage",
+        "Glass stuff",
+        "Noisy stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Toxtricity Amped Form",
+      "number": 197,
+      "habitat": "Humid",
+      "favorites": [
+        "Electronics",
+        "Noisy stuff",
+        "Play spaces",
+        "Sharp stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Toxtricity Low Key Form",
+      "number": 197,
+      "habitat": "Humid",
+      "favorites": [
+        "Electronics",
+        "Noisy stuff",
+        "Play spaces",
+        "Sharp stuff",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Fidough",
+      "number": 198,
+      "habitat": "Warm",
+      "favorites": [
+        "Cute stuff",
+        "Letters and words",
+        "Lots of fire",
+        "Soft stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Dachsbun",
+      "number": 199,
+      "habitat": "Warm",
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Looks like food",
+        "Lots of fire",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Charcadet",
+      "number": 200,
+      "habitat": "Warm",
+      "favorites": [
+        "Exercise",
+        "Lots of fire",
+        "Luxury",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Armarouge",
+      "number": 201,
+      "habitat": "Warm",
+      "favorites": [
+        "Exercise",
+        "Lots of fire",
+        "Luxury",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Ceruledge",
+      "number": 202,
+      "habitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Luxury",
+        "Spooky stuff",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Glimmet",
+      "number": 203,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Garbage",
+        "Hard stuff",
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Glimmora",
+      "number": 204,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Garbage",
+        "Hard stuff",
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Gimmighoul",
+      "number": 205,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Metal stuff",
+        "Shiny stuff",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Gholdengo",
+      "number": 206,
+      "habitat": "Bright",
+      "favorites": [
+        "Complicated stuff",
+        "Metal stuff",
+        "Shiny stuff",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Vulpix",
+      "number": 207,
+      "habitat": "Warm",
+      "favorites": [
+        "Cute stuff",
+        "Lots of fire",
+        "Pretty flowers",
+        "Round stuff",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Ninetales",
+      "number": 208,
+      "habitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Luxury",
+        "Pretty flowers",
+        "Soft stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Poliwag",
+      "number": 209,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of water",
+        "Rides",
+        "Round stuff",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Poliwhirl",
+      "number": 210,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Exercise",
+        "Lots of nature",
+        "Lots of water",
+        "Spinning stuff"
+      ]
+    },
+    {
+      "name": "Poliwrath",
+      "number": 211,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Construction",
+        "Exercise",
+        "Group Activities",
+        "Lots of water"
+      ]
+    },
+    {
+      "name": "Politoed",
+      "number": 212,
+      "habitat": "Humid",
+      "favorites": [
+        "Gatherings",
+        "Group Activities",
+        "Lots of water",
+        "Noisy stuff",
+        "Play spaces"
+      ]
+    },
+    {
+      "name": "Abra",
+      "number": 213,
+      "habitat": "Dark",
+      "favorites": [
+        "Metal stuff",
+        "Soft stuff",
+        "Strange stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Kadabra",
+      "number": 214,
+      "habitat": "Dark",
+      "favorites": [
+        "Containers",
+        "Metal stuff",
+        "Strange stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Alakazam",
+      "number": 215,
+      "habitat": "Dark",
+      "favorites": [
+        "Letters and words",
+        "Metal stuff",
+        "Strange stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Mime Jr.",
+      "number": 216,
+      "habitat": "Bright",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Play spaces",
+        "Rides",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Mr. Mime",
+      "number": 217,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Rides",
+        "Strange stuff",
+        "Watching stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Porygon",
+      "number": 218,
+      "habitat": "Bright",
+      "favorites": [
+        "Blocky stuff",
+        "Colorful stuff",
+        "Construction",
+        "Soft stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Porygon2",
+      "number": 219,
+      "habitat": "Bright",
+      "favorites": [
+        "Colorful stuff",
+        "Construction",
+        "Round stuff",
+        "Soft stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Porygon-Z",
+      "number": 220,
+      "habitat": "Bright",
+      "favorites": [
+        "Colorful stuff",
+        "Fabric",
+        "Soft stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Dratini",
+      "number": 221,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Lots of fire",
+        "Lots of water",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Dragonair",
+      "number": 222,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Glass stuff",
+        "Lots of fire",
+        "Lots of water",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Dragonite",
+      "number": 223,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of fire",
+        "Nice breezes",
+        "Pretty flowers",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Cyndaquil",
+      "number": 224,
+      "habitat": "Warm",
+      "favorites": [
+        "Fabric",
+        "Lots of fire",
+        "Metal stuff",
+        "Rides",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Quilava",
+      "number": 225,
+      "habitat": "Warm",
+      "favorites": [
+        "Fabric",
+        "Lots of fire",
+        "Metal stuff",
+        "Rides",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Typhlosion",
+      "number": 226,
+      "habitat": "Warm",
+      "favorites": [
+        "Fabric",
+        "Lots of fire",
+        "Metal stuff",
+        "Rides",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Misdreavus",
+      "number": 227,
+      "habitat": "Dark",
+      "favorites": [
+        "Colorful stuff",
+        "Shiny stuff",
+        "Spooky stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mismagius",
+      "number": 228,
+      "habitat": "Dark",
+      "favorites": [
+        "Group Activities",
+        "Noisy stuff",
+        "Spooky stuff",
+        "Strange stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Girafarig",
+      "number": 229,
+      "habitat": "Warm",
+      "favorites": [
+        "Rides",
+        "Slender objects",
+        "Soft stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Farigiraf",
+      "number": 230,
+      "habitat": "Warm",
+      "favorites": [
+        "Rides",
+        "Slender objects",
+        "Soft stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Ralts",
+      "number": 231,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Healing",
+        "Strange stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Kirlia",
+      "number": 232,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Healing",
+        "Strange stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Gardevoir",
+      "number": 233,
+      "habitat": "Bright",
+      "favorites": [
+        "Healing",
+        "Luxury",
+        "Strange stuff",
+        "Symbols",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Gallade",
+      "number": 234,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Exercise",
+        "Fabric",
+        "Healing",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Plusle",
+      "number": 235,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Minun",
+      "number": 236,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Group Activities",
+        "Soft stuff"
+      ]
+    },
+    {
+      "name": "Trapinch",
+      "number": 237,
+      "habitat": "Dry",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Lots of dirt",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Vibrava",
+      "number": 238,
+      "habitat": "Dry",
+      "favorites": [
+        "Lots of dirt",
+        "Lots of fire",
+        "Lots of nature",
+        "Luxury",
+        "Noisy stuff"
+      ]
+    },
+    {
+      "name": "Flygon",
+      "number": 239,
+      "habitat": "Dry",
+      "favorites": [
+        "Lots of dirt",
+        "Lots of fire",
+        "Lots of nature",
+        "Stone stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Swablu",
+      "number": 240,
+      "habitat": "Bright",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Nice breezes",
+        "Soft stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Altaria",
+      "number": 241,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Nice breezes",
+        "Noisy stuff",
+        "Soft stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Duskull",
+      "number": 242,
+      "habitat": "Dark",
+      "favorites": [
+        "Fabric",
+        "Glass stuff",
+        "Rides",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Dusclops",
+      "number": 243,
+      "habitat": "Dark",
+      "favorites": [
+        "Containers",
+        "Rides",
+        "Soft stuff",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Dusknoir",
+      "number": 244,
+      "habitat": "Dark",
+      "favorites": [
+        "Containers",
+        "Group Activities",
+        "Rides",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Beldum",
+      "number": 245,
+      "habitat": "Cool",
+      "favorites": [
+        "Complicated stuff",
+        "Hard stuff",
+        "Metal stuff",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Metang",
+      "number": 246,
+      "habitat": "Cool",
+      "favorites": [
+        "Complicated stuff",
+        "Hard stuff",
+        "Metal stuff",
+        "Stone stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Metagross",
+      "number": 247,
+      "habitat": "Cool",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Luxury",
+        "Metal stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Snivy",
+      "number": 248,
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of nature",
+        "Lots of water",
+        "Shiny stuff",
+        "Wobbly stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Servine",
+      "number": 249,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Lots of nature",
+        "Lots of water",
+        "Shiny stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Serperior",
+      "number": 250,
+      "habitat": "Humid",
+      "favorites": [
+        "Containers",
+        "Lots of nature",
+        "Lots of water",
+        "Slender objects",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Froakie",
+      "number": 251,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Containers",
+        "Lots of water",
+        "Ocean vibes",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Frogadier",
+      "number": 252,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Exercise",
+        "Lots of water",
+        "Ocean vibes",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Greninja",
+      "number": 253,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Exercise",
+        "Lots of water",
+        "Ocean vibes",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Dedenne",
+      "number": 254,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Group Activities",
+        "Looks like food",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Noibat",
+      "number": 255,
+      "habitat": "Dark",
+      "favorites": [
+        "Looks like food",
+        "Lots of fire",
+        "Luxury",
+        "Nice breezes",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Noivern",
+      "number": 256,
+      "habitat": "Dark",
+      "favorites": [
+        "Looks like food",
+        "Lots of fire",
+        "Nice breezes",
+        "Play spaces",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Rookidee",
+      "number": 257,
+      "habitat": "Bright",
+      "favorites": [
+        "Containers",
+        "Nice breezes",
+        "Shiny stuff",
+        "Slender objects",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Corvisquire",
+      "number": 258,
+      "habitat": "Bright",
+      "favorites": [
+        "Containers",
+        "Nice breezes",
+        "Shiny stuff",
+        "Slender objects",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Corviknight",
+      "number": 259,
+      "habitat": "Bright",
+      "favorites": [
+        "Containers",
+        "Metal stuff",
+        "Nice breezes",
+        "Shiny stuff",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Dreepy",
+      "number": 260,
+      "habitat": "Humid",
+      "favorites": [
+        "Group Activities",
+        "Lots of fire",
+        "Rides",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Drakloak",
+      "number": 261,
+      "habitat": "Humid",
+      "favorites": [
+        "Group Activities",
+        "Lots of fire",
+        "Rides",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Dragapult",
+      "number": 262,
+      "habitat": "Humid",
+      "favorites": [
+        "Group Activities",
+        "Lots of fire",
+        "Rides",
+        "Spooky stuff",
+        "Strange stuff"
+      ]
+    },
+    {
+      "name": "Sprigatito",
+      "number": 263,
+      "habitat": "Bright",
+      "favorites": [
+        "Colorful stuff",
+        "Containers",
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Floragato",
+      "number": 264,
+      "habitat": "Bright",
+      "favorites": [
+        "Colorful stuff",
+        "Cute stuff",
+        "Lots of nature",
+        "Pretty flowers",
+        "Sharp stuff"
+      ]
+    },
+    {
+      "name": "Meowscarada",
+      "number": 265,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Lots of nature",
+        "Luxury",
+        "Pretty flowers",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Wattrel",
+      "number": 266,
+      "habitat": "Bright",
+      "favorites": [
+        "Complicated stuff",
+        "Electronics",
+        "Gatherings",
+        "Nice breezes",
+        "Ocean vibes"
+      ]
+    },
+    {
+      "name": "Kilowattrel",
+      "number": 267,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Gatherings",
+        "Nice breezes",
+        "Ocean vibes",
+        "Slender objects"
+      ]
+    },
+    {
+      "name": "Tinkatink",
+      "number": 268,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Cute stuff",
+        "Exercise",
+        "Looks like food",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Tinkatuff",
+      "number": 269,
+      "habitat": "Bright",
+      "favorites": [
+        "Construction",
+        "Cute stuff",
+        "Exercise",
+        "Group Activities",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Tinkaton",
+      "number": 270,
+      "habitat": "Bright",
+      "favorites": [
+        "Blocky stuff",
+        "Construction",
+        "Cute stuff",
+        "Exercise",
+        "Metal stuff"
+      ]
+    },
+    {
+      "name": "Aerodactyl",
+      "number": 271,
+      "habitat": "Dry",
+      "favorites": [
+        "Hard stuff",
+        "Nice breezes",
+        "Shiny stuff",
+        "Spinning stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Cranidos",
+      "number": 272,
+      "habitat": "Dry",
+      "favorites": [
+        "Exercise",
+        "Group Activities",
+        "Hard stuff",
+        "Stone stuff",
+        "Wobbly stuff"
+      ]
+    },
+    {
+      "name": "Rampardos",
+      "number": 273,
+      "habitat": "Dry",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Luxury",
+        "Metal stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Shieldon",
+      "number": 274,
+      "habitat": "Dry",
+      "favorites": [
+        "Hard stuff",
+        "Luxury",
+        "Metal stuff",
+        "Round stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Bastiodon",
+      "number": 275,
+      "habitat": "Dry",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Luxury",
+        "Metal stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Tyrunt",
+      "number": 276,
+      "habitat": "Dry",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Lots of fire",
+        "Luxury",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Tyrantrum",
+      "number": 277,
+      "habitat": "Dry",
+      "favorites": [
+        "Exercise",
+        "Hard stuff",
+        "Lots of fire",
+        "Luxury",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Amaura",
+      "number": 278,
+      "habitat": "Cool",
+      "favorites": [
+        "Containers",
+        "Group Activities",
+        "Hard stuff",
+        "Shiny stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Aurorus",
+      "number": 279,
+      "habitat": "Cool",
+      "favorites": [
+        "Hard stuff",
+        "Noisy stuff",
+        "Shiny stuff",
+        "Stone stuff",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Eevee",
+      "number": 280,
+      "habitat": "Warm",
+      "favorites": [
+        "Cute stuff",
+        "Group Activities",
+        "Letters and words",
+        "Soft stuff",
+        "Stone stuff"
+      ]
+    },
+    {
+      "name": "Vaporeon",
+      "number": 281,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Cute stuff",
+        "Lots of water",
+        "Pretty flowers",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Jolteon",
+      "number": 282,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Electronics",
+        "Glass stuff",
+        "Sharp stuff",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Flareon",
+      "number": 283,
+      "habitat": "Warm",
+      "favorites": [
+        "Cute stuff",
+        "Lots of fire",
+        "Metal stuff",
+        "Rides",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Espeon",
+      "number": 284,
+      "habitat": "Bright",
+      "favorites": [
+        "Complicated stuff",
+        "Cute stuff",
+        "Nice breezes",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Umbreon",
+      "number": 285,
+      "habitat": "Dark",
+      "favorites": [
+        "Cute stuff",
+        "Letters and words",
+        "Luxury",
+        "Shiny stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Leafeon",
+      "number": 286,
+      "habitat": "Bright",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Healing",
+        "Lots of nature",
+        "Pretty flowers"
+      ]
+    },
+    {
+      "name": "Glaceon",
+      "number": 287,
+      "habitat": "Cool",
+      "favorites": [
+        "Cute stuff",
+        "Glass stuff",
+        "Group Activities",
+        "Lots of water",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Sylveon",
+      "number": 288,
+      "habitat": "Warm",
+      "favorites": [
+        "Cute stuff",
+        "Fabric",
+        "Lots of nature",
+        "Noisy stuff",
+        "Round stuff"
+      ]
+    },
+    {
+      "name": "Kyogre",
+      "number": 289,
+      "habitat": "Humid",
+      "favorites": [
+        "Glass stuff",
+        "Lots of water",
+        "Luxury",
+        "Ocean vibes",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Raikou",
+      "number": 290,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Luxury",
+        "Nice breezes",
+        "Shiny stuff"
+      ]
+    },
+    {
+      "name": "Entei",
+      "number": 291,
+      "habitat": "Warm",
+      "favorites": [
+        "Exercise",
+        "Lots of fire",
+        "Luxury",
+        "Stone stuff",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Suicune",
+      "number": 292,
+      "habitat": "Humid",
+      "favorites": [
+        "Cleanliness",
+        "Healing",
+        "Lots of water",
+        "Ocean vibes",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Volcanion",
+      "number": 293,
+      "habitat": "Warm",
+      "favorites": [
+        "Containers",
+        "Lots of fire",
+        "Lots of water",
+        "Stone stuff",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Articuno",
+      "number": 294,
+      "habitat": "Cool",
+      "favorites": [
+        "Lots of water",
+        "Luxury",
+        "Nice breezes",
+        "Shiny stuff",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Zapdos",
+      "number": 295,
+      "habitat": "Bright",
+      "favorites": [
+        "Electronics",
+        "Glass stuff",
+        "Luxury",
+        "Nice breezes",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Moltres",
+      "number": 296,
+      "habitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Luxury",
+        "Nice breezes",
+        "Stone stuff",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Lugia",
+      "number": 297,
+      "habitat": "Humid",
+      "favorites": [
+        "Lots of water",
+        "Nice breezes",
+        "Ocean vibes",
+        "Strange stuff",
+        "Symbols"
+      ]
+    },
+    {
+      "name": "Ho-Oh",
+      "number": 298,
+      "habitat": "Warm",
+      "favorites": [
+        "Lots of fire",
+        "Lots of nature",
+        "Nice breezes",
+        "Symbols",
+        "Wooden stuff"
+      ]
+    },
+    {
+      "name": "Mewtwo",
+      "number": 299,
+      "habitat": "Dark",
+      "favorites": [
+        "Complicated stuff",
+        "Letters and words",
+        "Stone stuff",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    },
+    {
+      "name": "Mew",
+      "number": 300,
+      "habitat": "Warm",
+      "favorites": [
+        "Complicated stuff",
+        "Luxury",
+        "Play spaces",
+        "Strange stuff",
+        "Watching stuff"
+      ]
+    }
+  ]
+}

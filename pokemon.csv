@@ -1,0 +1,309 @@
+Number,Sprite,Name,Ability 1,Ability 2,Registered,Home,Litter drop,Habitat,,,Favorites,,,
+#001,,Bulbasaur,Grow,,FALSE,Withered Wasteland,,Bright,lots of nature,soft stuff,cute stuff,lots of water,group activities,sweet flavors
+#002,,Ivysaur,Grow,,FALSE,Bleak Beach,,Bright,lots of nature,soft stuff,cute stuff,pretty flowers,colorful stuff,sour flavors
+#003,,Venusaur,Litter,Grow,FALSE,Rocky Ridges,,Bright,lots of nature,soft stuff,cute stuff,pretty flowers,luxury,sour flavors
+#004,,Charmander,Burn,,FALSE,Sparkling Skylands,,Warm,lots of fire,wooden stuff,hard stuff,exercise,group activities,spicy flavors
+#005,,Charmeleon,Burn,,FALSE,Palette Town,,Warm,lots of fire,wooden stuff,hard stuff,exercise,rides,spicy flavors
+#006,,Charizard,Burn,Fly,FALSE,None,,Warm,lots of fire,nice breezes,wooden stuff,exercise,luxury,spicy flavors
+#007,,Squirtle,Water,,FALSE,,,Humid,lots of water,cleanliness,healing,cute stuff,group activities,sweet flavors
+#008,,Wartortle,Water,,FALSE,,,Humid,lots of water,cleanliness,healing,exercise,hard stuff,spicy flavors
+#009,,Blastoise,Water,Trade,FALSE,,,Humid,lots of water,cleanliness,healing,exercise,luxury,sour flavors
+#010,,Pidgey,Fly,Search,FALSE,,,Bright,soft stuff,nice breezes,watching stuff,lots of nature,play spaces,sour flavors
+#011,,Pidgeotto,Fly,Search,FALSE,,,Bright,soft stuff,nice breezes,watching stuff,lots of nature,looks like food,spicy flavors
+#012,,Pidgeot,Fly,Chop,FALSE,None,,Bright,soft stuff,nice breezes,wooden stuff,lots of nature,luxury,sour flavors
+#013,,Oddish,Grow,,FALSE,None,,Humid,lots of nature,lots of dirt,soft stuff,pretty flowers,lots of water,bitter flavors
+#014,,Gloom,Grow,,FALSE,,,Humid,lots of nature,lots of dirt,soft stuff,pretty flowers,garbage,dry flavors
+#015,,Vileplume,Litter,Grow,FALSE,,,Humid,lots of nature,lots of dirt,soft stuff,pretty flowers,colorful stuff,bitter flavors
+#016,,Bellossom,Grow,Hype,FALSE,,,Bright,lots of nature,pretty flowers,play spaces,cute stuff,noisy stuff,sour flavors
+#017,,Paras,Search,,FALSE,,,Humid,lots of nature,wooden stuff,watching stuff,lots of dirt,looks like food,bitter flavors
+#018,,Parasect,Search,,FALSE,,,Humid,lots of nature,wooden stuff,watching stuff,lots of dirt,strange stuff,bitter flavors
+#019,,Venonat,Search,,FALSE,,,Bright,lots of nature,wooden stuff,watching stuff,complicated stuff,letters and words,bitter flavors
+#020,,Venomoth,Search,,FALSE,,,Bright,lots of nature,wooden stuff,watching stuff,nice breezes,pretty flowers,bitter flavors
+#021,,Bellsprout,Litter,Grow,FALSE,,,Humid,lots of nature,wooden stuff,lots of dirt,lots of water,pretty flowers,dry flavors
+#022,,Weepinbell,Litter,Grow,FALSE,,,Humid,lots of nature,wooden stuff,lots of dirt,colorful stuff,pretty flowers,bitter flavors
+#023,,Victreebel,Grow,Chop,FALSE,,,Humid,lots of nature,wooden stuff,lots of dirt,colorful stuff,pretty flowers,bitter flavors
+#024,,Slowpoke,Water,Yawn,FALSE,,,Humid,lots of water,cleanliness,strange stuff,soft stuff,healing,dry flavors
+#025,,Slowbro,Water,Trade,FALSE,,,Humid,lots of water,cleanliness,strange stuff,group activities,healing,dry flavors
+#026,,Slowking,Water,Teleport,FALSE,,,Humid,lots of water,cleanliness,strange stuff,group activities,healing,sour flavors
+#027,,Magnemite,Generate,,FALSE,,,Bright,electronics,metal stuff,shiny stuff,hard stuff,group activities,bitter flavors
+#028,,Magneton,Generate,,FALSE,,,Bright,electronics,metal stuff,shiny stuff,gatherings,group activities,bitter flavors
+#029,,Magnezone,Generate,Recycle,FALSE,,,Bright,electronics,metal stuff,luxury,gatherings,hard stuff,bitter flavors
+#030,,Onix,Crush,Bulldoze,FALSE,,,Dry,stone stuff,lots of dirt,blocky stuff,slender objects,exercise,dry flavors
+#031,,Steelix,Crush,Bulldoze,FALSE,,,Dry,metal stuff,lots of dirt,stone stuff,slender objects,hard stuff,sour flavors
+#032,,Cubone,Build,,FALSE,,,Dry,lots of dirt,construction,exercise,slender objects,group activities,bitter flavors
+#033,,Marowak,Build,,FALSE,,,Dry,lots of dirt,construction,exercise,slender objects,luxury,dry flavors
+#034,,Tyrogue,Trade,,FALSE,,,Bright,exercise,group activities,fabric,stone stuff,round stuff,spicy flavors
+#035,,Hitmonlee,Trade,,FALSE,,,Bright,exercise,group activities,fabric,stone stuff,round stuff,spicy flavors
+#036,,Hitmonchan,Trade,,FALSE,,,Bright,exercise,group activities,fabric,stone stuff,round stuff,sweet flavors
+#037,,Hitmontop,Trade,,FALSE,,,Bright,exercise,group activities,fabric,stone stuff,round stuff,sweet flavors
+#038,,Koffing,Recycle,,FALSE,,,Dark,garbage,gatherings,complicated stuff,soft stuff,wobbly stuff,bitter flavors
+#039,,Weezing,Recycle,,FALSE,,,Dark,garbage,gatherings,complicated stuff,soft stuff,wobbly stuff,bitter flavors
+#040,,Tangela,Litter,Grow,FALSE,,,Bright,lots of nature,lots of water,gatherings,pretty flowers,slender objects,sour flavors
+#041,,Professor Tangrowth,Appraise,,FALSE,,,Humid,lots of nature,complicated stuff,letters and words,strange stuff,group activities,dry flavors
+#041,,Tangrowth,Litter,Grow,FALSE,,,Humid,lots of nature,lots of water,gatherings,pretty flowers,watching stuff,bitter flavors
+#042,,Scyther,Chop,,FALSE,,,Bright,lots of nature,nice breezes,wooden stuff,sharp stuff,exercise,spicy flavors
+#043,,Scizor,Chop,,FALSE,,,Bright,lots of nature,metal stuff,wooden stuff,hard stuff,exercise,bitter flavors
+#044,,Pinsir,Chop,Build,FALSE,,,Bright,lots of nature,wooden stuff,pretty flowers,sharp stuff,exercise,spicy flavors
+#045,,Magikarp,???,,FALSE,,,Humid,lots of water,ocean vibes,group activities,rides,wobbly stuff,sweet flavors
+#046,,Gyarados,Water,,FALSE,,,Humid,lots of water,ocean vibes,nice breezes,cleanliness,slender objects,spicy flavors
+#047,,Ditto,Transform,,FALSE,,,Bright,none,,,,,
+#048,,Hoothoot,Trade,Fly,FALSE,,,Dark,soft stuff,nice breezes,fabric,wobbly stuff,watching stuff,dry flavors
+#049,,Noctowl,Trade,Fly,FALSE,,,Dark,soft stuff,nice breezes,letters and words,containers,watching stuff,dry flavors
+#050,,Heracross,Chop,Build,FALSE,,,Bright,lots of nature,wooden stuff,pretty flowers,looks like food,exercise,sweet flavors
+#051,,Volbeat,Hype,,FALSE,,,Dark,lots of nature,wooden stuff,shiny stuff,cute stuff,group activities,sweet flavors
+#052,,Illumise,Hype,,FALSE,,,Dark,lots of nature,wooden stuff,shiny stuff,cute stuff,group activities,sour flavors
+#053,,Gulpin,Storage,,FALSE,,,Humid,cute stuff,looks like food,round stuff,containers,colorful stuff,spicy flavors
+#054,,Swalot,Storage,,FALSE,,,Humid,garbage,looks like food,round stuff,containers,colorful stuff,bitter flavors
+#055,,Cacnea,Grow,,FALSE,,,Dry,lots of nature,pretty flowers,cute stuff,round stuff,sharp stuff,spicy flavors
+#056,,Cacturne,Litter,Grow,FALSE,,,Dry,lots of nature,nice breezes,luxury,shiny stuff,sharp stuff,dry flavors
+#057,,Combee,Litter,,FALSE,,,Bright,lots of nature,nice breezes,wooden stuff,gatherings,group activities,sweet flavors
+#058,,Vespiquen,Gather Honey,Search,FALSE,,,Bright,lots of nature,nice breezes,wooden stuff,gatherings,complicated stuff,sweet flavors
+#059,,Shellos,Water,,FALSE,,,Humid,lots of water,ocean vibes,cleanliness,colorful stuff,containers,sour flavors
+#059,,Shellos East Sea,Water,,FALSE,,,Humid,lots of water,ocean vibes,cleanliness,colorful stuff,containers,dry flavors
+#060,,Gastrodon,Water,Trade,FALSE,,,Humid,lots of water,lots of dirt,ocean vibes,cleanliness,containers,sour flavors
+#060,,Gastrodon East Sea,Water,Trade,FALSE,,,Humid,lots of water,lots of dirt,ocean vibes,cleanliness,containers,dry flavors
+#061,,Drifloon,Dream Island,,FALSE,,,Warm,spooky stuff,strange stuff,nice breezes,cute stuff,round stuff,bitter flavors
+#062,,Drifblim,Fly,Gather,FALSE,,,Warm,spooky stuff,strange stuff,nice breezes,wobbly stuff,spinning stuff,bitter flavors
+#063,,Drilbur,Search,,FALSE,,,Dark,lots of dirt,stone stuff,lots of nature,watching stuff,sharp stuff,sour flavors
+#064,,Excadrill,Search,Chop,FALSE,,,Dark,lots of dirt,metal stuff,exercise,watching stuff,sharp stuff,sour flavors
+#065,,Timburr,Build,,FALSE,,,Bright,exercise,construction,wooden stuff,slender objects,blocky stuff,spicy flavors
+#066,,Gurdurr,Build,,FALSE,,,Bright,exercise,construction,metal stuff,slender objects,group activities,spicy flavors
+#067,,Conkeldurr,Build,Crush,FALSE,,,Bright,exercise,construction,stone stuff,slender objects,group activities,spicy flavors
+#068,,Litwick,Burn,,FALSE,,,Warm,spooky stuff,strange stuff,lots of fire,wobbly stuff,blocky stuff,bitter flavors
+#069,,Lampent,Burn,,FALSE,,,Warm,spooky stuff,strange stuff,lots of fire,wobbly stuff,containers,bitter flavors
+#070,,Chandelure,Burn,,FALSE,,,Warm,spooky stuff,strange stuff,lots of fire,wobbly stuff,watching stuff,dry flavors
+#071,,Axew,Chop,,FALSE,,,Dark,lots of fire,luxury,lots of dirt,hard stuff,sharp stuff,sweet flavors
+#072,,Fraxure,Chop,,FALSE,,,Dark,lots of fire,luxury,lots of dirt,exercise,sharp stuff,spicy flavors
+#073,,Haxorus,Litter,Chop,FALSE,,,Dark,lots of fire,luxury,lots of dirt,exercise,sharp stuff,sour flavors
+#074,,Goomy,Water,,FALSE,,,Humid,lots of water,luxury,lots of nature,cleanliness,healing,sweet flavors
+#075,,Sliggoo,Water,,FALSE,,,Humid,lots of water,luxury,soft stuff,cleanliness,healing,sweet flavors
+#076,,Goodra,Water,Trade,FALSE,,,Humid,lots of water,luxury,exercise,cleanliness,healing,sour flavors
+#077,,Cramorant,Fly,Water,FALSE,,,Humid,nice breezes,lots of water,ocean vibes,slender objects,looks like food,bitter flavors
+#078,,Pichu,Generate,,FALSE,,,Bright,electronics,glass stuff,cute stuff,pretty flowers,fabric,sweet flavors
+#079,,Peakychu,Illuminate,,FALSE,,,Bright,electronics,glass stuff,cute stuff,healing,letters and words,sweet flavors
+#079,,Pikachu,Generate,,FALSE,,,Bright,electronics,glass stuff,group activities,round stuff,rides,sour flavors
+#080,,Raichu,Generate,Hype,FALSE,,,Bright,electronics,glass stuff,group activities,round stuff,play spaces,sour flavors
+#081,,Zubat,Search,,FALSE,,,Dark,spooky stuff,nice breezes,wooden stuff,noisy stuff,complicated stuff,spicy flavors
+#082,,Golbat,Search,,FALSE,,,Dark,spooky stuff,nice breezes,wooden stuff,noisy stuff,complicated stuff,spicy flavors
+#083,,Crobat,Search,Chop,FALSE,,,Dark,spooky stuff,nice breezes,wooden stuff,garbage,watching stuff,dry flavors
+#084,,Meowth,Trade,,FALSE,,,Cool,containers,group activities,shiny stuff,glass stuff,luxury,spicy flavors
+#085,,Persian,Trade,Search,FALSE,,,Cool,containers,group activities,shiny stuff,watching stuff,luxury,sour flavors
+#086,,Psyduck,Search,,FALSE,,,Humid,lots of water,ocean vibes,strange stuff,complicated stuff,healing,dry flavors
+#087,,Golduck,Search,,FALSE,,,Humid,lots of water,ocean vibes,strange stuff,complicated stuff,sharp stuff,dry flavors
+#088,,Growlithe,Burn,Search,FALSE,,,Warm,lots of fire,stone stuff,nice breezes,letters and words,pretty flowers,sweet flavors
+#089,,Arcanine,Burn,Search,FALSE,,,Warm,lots of fire,stone stuff,nice breezes,watching stuff,symbols,spicy flavors
+#090,,Farfetch'd,Chop,Build,FALSE,,,Warm,soft stuff,nice breezes,wooden stuff,slender objects,exercise,spicy flavors
+#091,,Grimer,Litter,,FALSE,,,Dark,garbage,spooky stuff,gatherings,shiny stuff,containers,bitter flavors
+#092,,Muk,Litter,,FALSE,,,Dark,garbage,spooky stuff,gatherings,shiny stuff,colorful stuff,bitter flavors
+#093,,Gastly,Gather,Trade,FALSE,,,Dark,spooky stuff,strange stuff,garbage,containers,group activities,spicy flavors
+#094,,Haunter,Gather,Trade,FALSE,,,Dark,spooky stuff,strange stuff,garbage,wobbly stuff,group activities,spicy flavors
+#095,,Gengar,Gather,Trade,FALSE,,,Dark,spooky stuff,strange stuff,garbage,rides,group activities,sweet flavors
+#096,,Voltorb,Generate,Explode,FALSE,,,Bright,electronics,shiny stuff,round stuff,colorful stuff,spinning stuff,bitter flavors
+#097,,Electrode,Generate,Explode,FALSE,,,Bright,electronics,shiny stuff,round stuff,play spaces,spinning stuff,sour flavors
+#098,,Exeggcute,Grow,Teleport,FALSE,,,Bright,lots of nature,strange stuff,gatherings,watching stuff,group activities,spicy flavors
+#099,,Exeggutor,Grow,Teleport,FALSE,,,Bright,lots of nature,strange stuff,gatherings,watching stuff,wooden stuff,dry flavors
+#100,,Happiny,Trade,,FALSE,,,Bright,soft stuff,fabric,healing,round stuff,containers,sweet flavors
+#101,,Chansey,Trade,,FALSE,,,Bright,soft stuff,fabric,healing,round stuff,group activities,sweet flavors
+#102,,Blissey,Litter,Trade,FALSE,,,Bright,soft stuff,fabric,healing,round stuff,group activities,sour flavors
+#103,,Elekid,Generate,,FALSE,,,Bright,electronics,glass stuff,cute stuff,round stuff,spinning stuff,sweet flavors
+#104,,Electabuzz,Generate,,FALSE,,,Bright,electronics,glass stuff,lots of fire,sharp stuff,exercise,spicy flavors
+#105,,Electivire,Generate,Crush,FALSE,,,Bright,electronics,glass stuff,lots of fire,hard stuff,exercise,sour flavors
+#106,,Lapras,Water,,FALSE,,,Humid,lots of water,ocean vibes,cleanliness,watching stuff,healing,sour flavors
+#107,,Munchlax,Bulldoze,,FALSE,,,Warm,soft stuff,lots of nature,looks like food,wobbly stuff,group activities,dry flavors
+#108,,Mosslax,Eat,,FALSE,,,Bright,soft stuff,fabric,looks like food,watching stuff,strange stuff,spicy flavors
+#108,,Snorlax,Trade,Bulldoze,FALSE,,,Warm,soft stuff,fabric,looks like food,wobbly stuff,rides,dry flavors
+#109,,Spinarak,Litter,,FALSE,,,Humid,lots of nature,wooden stuff,garbage,rides,colorful stuff,bitter flavors
+#110,,Ariados,Litter,,FALSE,,,Humid,lots of nature,wooden stuff,garbage,rides,colorful stuff,sour flavors
+#111,,Mareep,Litter,Generate,FALSE,,,Bright,electronics,shiny stuff,glass stuff,cute stuff,fabric,sweet flavors
+#112,,Flaaffy,Litter,Generate,FALSE,,,Bright,electronics,shiny stuff,glass stuff,cute stuff,rides,bitter flavors
+#113,,Ampharos,Generate,Trade,FALSE,,,Bright,electronics,shiny stuff,glass stuff,cute stuff,pretty flowers,sour flavors
+#114,,Azurill,Water,Hype,FALSE,,,Humid,lots of water,cute stuff,cleanliness,healing,rides,sour flavors
+#115,,Marill,Water,Hype,FALSE,,,Humid,lots of water,cute stuff,cleanliness,round stuff,symbols,sour flavors
+#116,,Azumarill,Water,Build,FALSE,,,Humid,lots of water,cute stuff,construction,wobbly stuff,symbols,sour flavors
+#117,,Paldean Wooper,Litter,,FALSE,,,Humid,garbage,lots of dirt,stone stuff,cleanliness,group activities,sour flavors
+#118,,Clodsire,Litter,Bulldoze,FALSE,,,Humid,garbage,lots of dirt,lots of water,cleanliness,round stuff,bitter flavors
+#119,,Smeargle,Paint,,FALSE,,,Bright,soft stuff,fabric,strange stuff,colorful stuff,shiny stuff,dry flavors
+#120,,Torchic,Burn,,FALSE,,,Warm,lots of fire,stone stuff,cute stuff,containers,pretty flowers,sweet flavors
+#121,,Combusken,Burn,Build,FALSE,,,Warm,lots of fire,stone stuff,exercise,containers,construction,spicy flavors
+#122,,Blaziken,Burn,Build,FALSE,,,Warm,lots of fire,luxury,exercise,containers,construction,spicy flavors
+#123,,Wingull,Water,Fly,FALSE,,,Humid,lots of water,nice breezes,cleanliness,ocean vibes,watching stuff,dry flavors
+#124,,Pelipper,Water,Fly,FALSE,,,Humid,lots of water,nice breezes,cleanliness,ocean vibes,watching stuff,dry flavors
+#125,,Makuhita,Build,Bulldoze,FALSE,,,Bright,exercise,construction,fabric,round stuff,wooden stuff,sweet flavors
+#126,,Hariyama,Build,Bulldoze,FALSE,,,Bright,exercise,construction,fabric,round stuff,rides,spicy flavors
+#127,,Absol,Chop,,FALSE,,,Dark,soft stuff,nice breezes,letters and words,complicated stuff,exercise,dry flavors
+#128,,Piplup,Water,,FALSE,,,Humid,lots of water,ocean vibes,nice breezes,cleanliness,containers,sweet flavors
+#129,,Prinplup,Water,Trade,FALSE,,,Humid,lots of water,ocean vibes,nice breezes,cleanliness,containers,dry flavors
+#130,,Empoleon,Water,Trade,FALSE,,,Humid,lots of water,ocean vibes,metal stuff,cleanliness,letters and words,bitter flavors
+#131,,Audino,Trade,,FALSE,,,Bright,soft stuff,fabric,healing,cute stuff,round stuff,bitter flavors
+#132,,Trubbish,Recycle,,FALSE,,,Humid,garbage,containers,complicated stuff,shiny stuff,gatherings,bitter flavors
+#133,,Garbodor,Litter,Recycle,FALSE,,,Humid,garbage,containers,complicated stuff,shiny stuff,gatherings,sour flavors
+#134,,Zorua,Trade,,FALSE,,,Dark,shiny stuff,luxury,glass stuff,cute stuff,group activities,sour flavors
+#135,,Zoroark,Trade,Chop,FALSE,,,Dark,shiny stuff,luxury,glass stuff,strange stuff,group activities,spicy flavors
+#136,,Minccino,Gather,,FALSE,,,Bright,soft stuff,fabric,rides,cute stuff,cleanliness,sweet flavors
+#137,,Cinccino,Gather,Recycle,FALSE,,,Bright,soft stuff,fabric,rides,cute stuff,cleanliness,sour flavors
+#138,,Grubbin,Chop,,FALSE,,,Bright,lots of nature,electronics,watching stuff,lots of dirt,containers,dry flavors
+#139,,Charjabug,Generate,Chop,FALSE,,,Bright,lots of nature,electronics,watching stuff,glass stuff,blocky stuff,bitter flavors
+#140,,Vikavolt,Generate,Chop,FALSE,,,Bright,lots of nature,electronics,exercise,glass stuff,nice breezes,dry flavors
+#141,,Mimikyu,Trade,,FALSE,,,Dark,spooky stuff,cute stuff,electronics,fabric,group activities,bitter flavors
+#142,,Pawmi,Generate,,FALSE,,,Bright,electronics,shiny stuff,cute stuff,glass stuff,group activities,sweet flavors
+#143,,Pawmo,Generate,Crush,FALSE,,,Bright,electronics,shiny stuff,exercise,glass stuff,group activities,sweet flavors
+#144,,Pawmot,Generate,Crush,FALSE,,,Bright,electronics,shiny stuff,exercise,healing,group activities,dry flavors
+#145,,Tatsugiri Curly Form,Trade,,FALSE,,,Humid,lots of water,ocean vibes,group activities,slender objects,gatherings,sour flavors
+#145,,Tatsugiri Droopy Form,Trade,,FALSE,,,Humid,lots of dirt,ocean vibes,group activities,spinning stuff,blocky stuff,sweet flavors
+#145,,Tatsugiri Stretchy Form,Trade,,FALSE,,,Humid,lots of water,ocean vibes,group activities,letters and words,containers,spicy flavors
+#146,,Ekans,Search,,FALSE,,,Dark,garbage,watching stuff,lots of nature,slender objects,spinning stuff,spicy flavors
+#147,,Arbok,Search,,FALSE,,,Dark,garbage,watching stuff,lots of nature,slender objects,spinning stuff,spicy flavors
+#148,,Cleffa,Hype,,FALSE,,,Dark,cute stuff,round stuff,colorful stuff,healing,rides,sweet flavors
+#149,,Clefairy,Hype,,FALSE,,,Dark,cute stuff,play spaces,pretty flowers,healing,group activities,sweet flavors
+#150,,Clefable,Hype,Trade,FALSE,,,Dark,cute stuff,play spaces,pretty flowers,healing,group activities,sour flavors
+#151,,Igglybuff,Hype,,FALSE,,,Warm,soft stuff,cute stuff,play spaces,healing,noisy stuff,sweet flavors
+#152,,Jigglypuff,Hype,,FALSE,,,Bright,soft stuff,cute stuff,play spaces,healing,wobbly stuff,sweet flavors
+#153,,Wigglytuff,Hype,Trade,FALSE,,,Bright,soft stuff,cute stuff,play spaces,healing,group activities,sour flavors
+#154,,Diglett,Hype,,FALSE,,,Dark,lots of dirt,play spaces,cute stuff,group activities,slender objects,bitter flavors
+#155,,Dugtrio,Hype,Crush,FALSE,,,Dark,lots of dirt,play spaces,gatherings,group activities,slender objects,spicy flavors
+#156,,Machop,Build,Gather,FALSE,,,Bright,exercise,construction,stone stuff,hard stuff,group activities,spicy flavors
+#157,,Machoke,Build,Gather,FALSE,,,Bright,exercise,construction,stone stuff,hard stuff,group activities,sour flavors
+#158,,Machamp,Build,Gather,FALSE,,,Bright,exercise,construction,stone stuff,hard stuff,group activities,spicy flavors
+#159,,Geodude,Crush,,FALSE,,,Dark,stone stuff,hard stuff,spinning stuff,round stuff,exercise,dry flavors
+#160,,Graveler,Crush,,FALSE,,,Dark,stone stuff,hard stuff,spinning stuff,round stuff,exercise,bitter flavors
+#161,,Golem,Crush,Trade,FALSE,,,Dark,stone stuff,hard stuff,spinning stuff,round stuff,exercise,sour flavors
+#162,,Magby,Burn,,FALSE,,,Warm,lots of fire,stone stuff,watching stuff,cute stuff,wobbly stuff,sweet flavors
+#163,,Magmar,Burn,,FALSE,,,Warm,lots of fire,stone stuff,electronics,hard stuff,exercise,sweet flavors
+#164,,Magmortar,Burn,Crush,FALSE,,,Warm,lots of fire,stone stuff,electronics,hard stuff,exercise,dry flavors
+#165,,Bonsly,Bulldoze,,FALSE,,,Dry,stone stuff,hard stuff,lots of nature,wooden stuff,round stuff,sour flavors
+#166,,Sudowoodo,Trade,Bulldoze,FALSE,,,Dry,stone stuff,hard stuff,lots of nature,wooden stuff,watching stuff,dry flavors
+#167,,Murkrow,Trade,Fly,FALSE,,,Dark,shiny stuff,nice breezes,group activities,luxury,fabric,bitter flavors
+#168,,Honchkrow,Trade,Fly,FALSE,,,Dark,shiny stuff,nice breezes,spooky stuff,letters and words,glass stuff,bitter flavors
+#169,,Larvitar,Crush,Bulldoze,FALSE,,,Dark,stone stuff,lots of dirt,luxury,shiny stuff,looks like food,sweet flavors
+#170,,Pupitar,Crush,Bulldoze,FALSE,,,Dark,stone stuff,hard stuff,luxury,shiny stuff,watching stuff,dry flavors
+#171,,Tyranitar,Crush,Bulldoze,FALSE,,,Dark,stone stuff,hard stuff,luxury,shiny stuff,exercise,spicy flavors
+#172,,Lotad,Water,,FALSE,,,Humid,lots of water,lots of nature,cleanliness,containers,noisy stuff,dry flavors
+#173,,Lombre,Water,,FALSE,,,Humid,lots of water,lots of nature,cleanliness,containers,noisy stuff,bitter flavors
+#174,,Ludicolo,Water,Hype,FALSE,,,Humid,lots of water,lots of nature,play spaces,containers,noisy stuff,dry flavors
+#175,,Mawile,Trade,Build,FALSE,,,Bright,metal stuff,cute stuff,colorful stuff,looks like food,group activities,dry flavors
+#176,,Torkoal,Burn,,FALSE,,,Warm,lots of fire,stone stuff,metal stuff,hard stuff,watching stuff,dry flavors
+#177,,Kricketot,Hype,,FALSE,,,Dark,lots of nature,wooden stuff,noisy stuff,colorful stuff,watching stuff,bitter flavors
+#178,,Kricketune,Hype,,FALSE,,,Dark,lots of nature,wooden stuff,noisy stuff,colorful stuff,watching stuff,spicy flavors
+#179,,Chatot,Hype,Fly,FALSE,,,Warm,nice breezes,fabric,slender objects,play spaces,noisy stuff,sweet flavors
+#180,,Riolu,Build,,FALSE,,,Dark,exercise,fabric,construction,gatherings,watching stuff,spicy flavors
+#181,,Lucario,Build,,FALSE,,,Dark,exercise,metal stuff,construction,complicated stuff,healing,dry flavors
+#182,,Stereo Rotom,DJ,,FALSE,,,Bright,shiny stuff,glass stuff,noisy stuff,group activities,blocky stuff,bitter flavors
+#183,,Larvesta,Burn,,FALSE,,,Dry,lots of nature,lots of fire,sharp stuff,wooden stuff,symbols,bitter flavors
+#184,,Volcarona,Litter,Burn,FALSE,,,Dry,lots of nature,lots of fire,letters and words,wooden stuff,symbols,dry flavors
+#185,,Rowlet,Grow,,FALSE,,,Dark,lots of nature,wooden stuff,nice breezes,containers,spinning stuff,dry flavors
+#186,,Dartrix,Grow,Chop,FALSE,,,Dark,lots of nature,wooden stuff,nice breezes,slender objects,cleanliness,sour flavors
+#187,,Decidueye,Grow,Chop,FALSE,,,Dark,lots of nature,spooky stuff,wooden stuff,nice breezes,letters and words,dry flavors
+#188,,Scorbunny,Burn,,FALSE,,,Warm,lots of fire,stone stuff,soft stuff,group activities,sharp stuff,dry flavors
+#189,,Raboot,Burn,,FALSE,,,Warm,lots of fire,stone stuff,play spaces,group activities,construction,dry flavors
+#190,,Cinderace,Burn,Hype,FALSE,,,Warm,lots of fire,stone stuff,play spaces,group activities,round stuff,spicy flavors
+#191,,Skwovet,Search,Hype,FALSE,,,Warm,soft stuff,wooden stuff,watching stuff,looks like food,round stuff,dry flavors
+#192,,Greedent,Party,,FALSE,,,Warm,soft stuff,metal stuff,group activities,looks like food,luxury,sweet flavors
+#193,,Rolycoly,Burn,Gather,FALSE,,,Warm,stone stuff,lots of fire,hard stuff,metal stuff,rides,sour flavors
+#194,,Carkol,Burn,Gather,FALSE,,,Warm,stone stuff,lots of fire,hard stuff,metal stuff,rides,spicy flavors
+#195,,Coalossal,Burn,Gather,FALSE,,,Warm,stone stuff,lots of fire,hard stuff,metal stuff,rides,spicy flavors
+#196,,Toxel,Generate,,FALSE,,,Humid,electronics,shiny stuff,noisy stuff,glass stuff,garbage,sweet flavors
+#197,,Toxtricity Amped Form,Generate,Hype,FALSE,,,Humid,electronics,play spaces,noisy stuff,slender objects,sharp stuff,spicy flavors
+#00,,Toxtricity Low Key Form,Generate,Hype,FALSE,,,Humid,electronics,play spaces,noisy stuff,slender objects,sharp stuff,bitter flavors
+#198,,Fidough,Search,,FALSE,,,Warm,cute stuff,watching stuff,soft stuff,lots of fire,letters and words,sweet flavors
+#199,,Dachsbun,Search,Trade,FALSE,,,Warm,cute stuff,watching stuff,group activities,lots of fire,looks like food,sour flavors
+#200,,Charcadet,Burn,,FALSE,,,Warm,lots of fire,stone stuff,strange stuff,exercise,luxury,sweet flavors
+#201,,Armarouge,Burn,,FALSE,,,Warm,lots of fire,stone stuff,strange stuff,exercise,luxury,spicy flavors
+#202,,Ceruledge,Burn,,FALSE,,,Warm,lots of fire,stone stuff,spooky stuff,strange stuff,luxury,bitter flavors
+#203,,Glimmet,Litter,,FALSE,,,Dark,stone stuff,hard stuff,garbage,shiny stuff,complicated stuff,bitter flavors
+#204,,Glimmora,Litter,,FALSE,,,Dark,stone stuff,hard stuff,garbage,shiny stuff,complicated stuff,bitter flavors
+#205,,Gimmighoul,Collect,,FALSE,,,Dark,spooky stuff,metal stuff,strange stuff,shiny stuff,complicated stuff,bitter flavors
+#206,,Gholdengo,Collect,,FALSE,,,Bright,spooky stuff,metal stuff,strange stuff,shiny stuff,complicated stuff,dry flavors
+#207,,Vulpix,Burn,,FALSE,,,Warm,lots of fire,soft stuff,cute stuff,round stuff,pretty flowers,bitter flavors
+#208,,Ninetales,Burn,,FALSE,,,Warm,lots of fire,soft stuff,watching stuff,luxury,pretty flowers,dry flavors
+#209,,Poliwag,Water,,FALSE,,,Humid,lots of water,cleanliness,round stuff,rides,spinning stuff,sweet flavors
+#210,,Poliwhirl,Water,,FALSE,,,Humid,lots of water,cleanliness,lots of nature,exercise,spinning stuff,bitter flavors
+#211,,Poliwrath,Water,Build,FALSE,,,Humid,lots of water,cleanliness,construction,exercise,group activities,spicy flavors
+#212,,Politoed,Water,Hype,FALSE,,,Humid,lots of water,play spaces,noisy stuff,gatherings,group activities,sour flavors
+#213,,Abra,Teleport,,FALSE,,,Dark,strange stuff,wobbly stuff,metal stuff,soft stuff,watching stuff,dry flavors
+#214,,Kadabra,Teleport,,FALSE,,,Dark,strange stuff,wobbly stuff,metal stuff,containers,watching stuff,dry flavors
+#215,,Alakazam,Teleport,Trade,FALSE,,,Dark,strange stuff,wobbly stuff,metal stuff,letters and words,watching stuff,bitter flavors
+#216,,Mime Jr.,Gather,,FALSE,,,Bright,strange stuff,cute stuff,rides,play spaces,colorful stuff,sweet flavors
+#217,,Mr. Mime,Gather,Build,FALSE,,,Bright,strange stuff,cute stuff,rides,wobbly stuff,lots of water,bitter flavors
+#218,,Porygon,Recycle,,FALSE,,,Bright,soft stuff,strange stuff,blocky stuff,construction,colorful stuff,bitter flavors
+#219,,Porygon2,Recycle,,FALSE,,,Bright,soft stuff,strange stuff,round stuff,construction,colorful stuff,sour flavors
+#220,,Porygon-Z,Rarify,,FALSE,,,Bright,soft stuff,strange stuff,fabric,watching stuff,colorful stuff,dry flavors
+#221,,Dratini,Water,,FALSE,,,Humid,lots of water,lots of fire,cleanliness,cute stuff,slender objects,sweet flavors
+#222,,Dragonair,Water,,FALSE,,,Humid,lots of water,lots of fire,cleanliness,glass stuff,slender objects,sweet flavors
+#223,,Dragonite,Water,Fly,FALSE,,,Humid,lots of fire,nice breezes,cleanliness,symbols,pretty flowers,dry flavors
+#224,,Cyndaquil,Burn,,FALSE,,,Warm,lots of fire,fabric,slender objects,metal stuff,rides,sweet flavors
+#225,,Quilava,Burn,,FALSE,,,Warm,lots of fire,fabric,slender objects,metal stuff,rides,sweet flavors
+#226,,Typhlosion,Burn,Trade,FALSE,,,Warm,lots of fire,fabric,slender objects,metal stuff,rides,dry flavors
+#227,,Misdreavus,Trade,,FALSE,,,Dark,spooky stuff,strange stuff,shiny stuff,colorful stuff,watching stuff,dry flavors
+#228,,Mismagius,Gather,Trade,FALSE,,,Dark,spooky stuff,strange stuff,noisy stuff,wobbly stuff,group activities,bitter flavors
+#229,,Girafarig,Gather,,FALSE,,,Warm,soft stuff,strange stuff,rides,watching stuff,slender objects,sour flavors
+#230,,Farigiraf,Gather,Search,FALSE,,,Warm,soft stuff,strange stuff,rides,watching stuff,slender objects,sour flavors
+#231,,Ralts,Teleport,,FALSE,,,Bright,strange stuff,cute stuff,healing,watching stuff,symbols,sweet flavors
+#232,,Kirlia,Teleport,,FALSE,,,Bright,strange stuff,cute stuff,healing,watching stuff,symbols,sweet flavors
+#233,,Gardevoir,Teleport,Trade,FALSE,,,Bright,strange stuff,luxury,healing,watching stuff,symbols,sour flavors
+#234,,Gallade,Teleport,Build,FALSE,,,Bright,strange stuff,exercise,healing,construction,fabric,spicy flavors
+#235,,Plusle,Generate,,FALSE,,,Bright,electronics,glass stuff,soft stuff,cute stuff,group activities,sweet flavors
+#236,,Minun,Generate,,FALSE,,,Bright,electronics,glass stuff,soft stuff,cute stuff,group activities,spicy flavors
+#237,,Trapinch,Litter,Bulldoze,FALSE,,,Dry,lots of dirt,hard stuff,strange stuff,watching stuff,exercise,spicy flavors
+#238,,Vibrava,Bulldoze,Fly,FALSE,,,Dry,lots of dirt,lots of fire,lots of nature,luxury,noisy stuff,bitter flavors
+#239,,Flygon,Bulldoze,Fly,FALSE,,,Dry,lots of dirt,lots of fire,lots of nature,stone stuff,wooden stuff,sour flavors
+#240,,Swablu,Litter,,FALSE,,,Bright,soft stuff,nice breezes,cute stuff,watching stuff,cleanliness,sweet flavors
+#241,,Altaria,Litter,Fly,FALSE,,,Bright,soft stuff,nice breezes,cute stuff,watching stuff,noisy stuff,sour flavors
+#242,,Duskull,Gather,,FALSE,,,Dark,spooky stuff,strange stuff,rides,glass stuff,fabric,bitter flavors
+#243,,Dusclops,Gather,,FALSE,,,Dark,spooky stuff,strange stuff,rides,soft stuff,containers,sour flavors
+#244,,Dusknoir,Gather,Trade,FALSE,,,Dark,spooky stuff,strange stuff,rides,group activities,containers,bitter flavors
+#245,,Beldum,Recycle,,FALSE,,,Cool,metal stuff,strange stuff,hard stuff,complicated stuff,stone stuff,sour flavors
+#246,,Metang,Recycle,,FALSE,,,Cool,metal stuff,strange stuff,hard stuff,complicated stuff,stone stuff,bitter flavors
+#247,,Metagross,Recycle,Crush,FALSE,,,Cool,metal stuff,strange stuff,hard stuff,exercise,luxury,dry flavors
+#248,,Snivy,Grow,,FALSE,,,Humid,lots of nature,wooden stuff,lots of water,wobbly stuff,shiny stuff,sour flavors
+#249,,Servine,Litter,Grow,FALSE,,,Humid,lots of nature,wooden stuff,lots of water,cleanliness,shiny stuff,bitter flavors
+#250,,Serperior,Litter,Grow,FALSE,,,Humid,lots of nature,wooden stuff,lots of water,containers,slender objects,dry flavors
+#251,,Froakie,Water,,FALSE,,,Humid,lots of water,ocean vibes,cleanliness,watching stuff,containers,spicy flavors
+#252,,Frogadier,Water,,FALSE,,,Humid,lots of water,ocean vibes,cleanliness,watching stuff,exercise,spicy flavors
+#253,,Greninja,Water,Chop,FALSE,,,Humid,lots of water,ocean vibes,cleanliness,shiny stuff,exercise,bitter flavors
+#254,,Dedenne,Search,,FALSE,,,Bright,electronics,cute stuff,watching stuff,group activities,looks like food,sweet flavors
+#255,,Noibat,Search,,FALSE,,,Dark,nice breezes,lots of fire,watching stuff,luxury,looks like food,spicy flavors
+#256,,Noivern,Search,Fly,FALSE,,,Dark,nice breezes,lots of fire,lots of water,play spaces,looks like food,dry flavors
+#257,,Rookidee,Chop,,FALSE,,,Bright,nice breezes,shiny stuff,containers,slender objects,wooden stuff,sour flavors
+#258,,Corvisquire,Chop,,FALSE,,,Bright,nice breezes,shiny stuff,containers,slender objects,wooden stuff,dry flavors
+#259,,Corviknight,Chop,Fly,FALSE,,,Bright,nice breezes,metal stuff,shiny stuff,containers,wooden stuff,bitter flavors
+#260,,Dreepy,Gather,Search,FALSE,,,Humid,lots of fire,spooky stuff,rides,strange stuff,group activities,spicy flavors
+#261,,Drakloak,Gather,Search,FALSE,,,Humid,lots of fire,spooky stuff,rides,strange stuff,group activities,sweet flavors
+#262,,Dragapult,Gather,Trade,FALSE,,,Humid,lots of fire,spooky stuff,rides,strange stuff,group activities,spicy flavors
+#263,,Sprigatito,Grow,,FALSE,,,Bright,lots of nature,pretty flowers,containers,colorful stuff,cute stuff,sweet flavors
+#264,,Floragato,Grow,,FALSE,,,Bright,lots of nature,pretty flowers,sharp stuff,colorful stuff,cute stuff,sour flavors
+#265,,Meowscarada,Grow,Hype,FALSE,,,Bright,lots of nature,pretty flowers,shiny stuff,luxury,cute stuff,dry flavors
+#266,,Wattrel,Generate,,FALSE,,,Bright,electronics,nice breezes,ocean vibes,gatherings,complicated stuff,spicy flavors
+#267,,Kilowattrel,Generate,Fly,FALSE,,,Bright,electronics,nice breezes,ocean vibes,gatherings,slender objects,dry flavors
+#268,,Tinkatink,Build,,FALSE,,,Bright,cute stuff,metal stuff,construction,looks like food,exercise,sweet flavors
+#269,,Tinkatuff,Build,,FALSE,,,Bright,cute stuff,metal stuff,construction,group activities,exercise,sour flavors
+#270,,Tinkaton,Engineer,,FALSE,,,Bright,cute stuff,metal stuff,construction,blocky stuff,exercise,spicy flavors
+#271,,Aerodactyl,Fly,,FALSE,,,Dry,stone stuff,nice breezes,hard stuff,shiny stuff,spinning stuff,sour flavors
+#272,,Cranidos,Crush,,FALSE,,,Dry,stone stuff,hard stuff,wobbly stuff,group activities,exercise,spicy flavors
+#273,,Rampardos,Litter,Crush,FALSE,,,Dry,stone stuff,hard stuff,metal stuff,luxury,exercise,dry flavors
+#274,,Shieldon,Crush,,FALSE,,,Dry,stone stuff,hard stuff,metal stuff,luxury,round stuff,sweet flavors
+#275,,Bastiodon,Litter,Crush,FALSE,,,Dark,stone stuff,hard stuff,metal stuff,luxury,exercise,bitter flavors
+#276,,Tyrunt,Crush,,FALSE,,,Dry,stone stuff,hard stuff,lots of fire,luxury,exercise,sweet flavors
+#277,,Tyrantrum,Litter,Crush,FALSE,,,Dry,stone stuff,hard stuff,lots of fire,luxury,exercise,sour flavors
+#278,,Amaura,Crush,,FALSE,,,Cool,stone stuff,hard stuff,shiny stuff,group activities,containers,dry flavors
+#279,,Aurorus,Litter,Crush,FALSE,,,Cool,stone stuff,hard stuff,shiny stuff,noisy stuff,symbols,sour flavors
+#280,,Eevee,Trade,,FALSE,,,Warm,soft stuff,stone stuff,cute stuff,letters and words,group activities,sweet flavors
+#281,,Vaporeon,Water,,FALSE,,,Humid,lots of water,cleanliness,cute stuff,pretty flowers,watching stuff,sweet flavors
+#282,,Jolteon,Generate,,FALSE,,,Bright,electronics,shiny stuff,cute stuff,glass stuff,sharp stuff,spicy flavors
+#283,,Flareon,Burn,,FALSE,,,Warm,lots of fire,wooden stuff,cute stuff,metal stuff,rides,spicy flavors
+#284,,Espeon,Gather,,FALSE,,,Bright,strange stuff,nice breezes,cute stuff,complicated stuff,watching stuff,sweet flavors
+#285,,Umbreon,Search,,FALSE,,,Dark,shiny stuff,luxury,cute stuff,letters and words,watching stuff,bitter flavors
+#286,,Leafeon,Grow,,FALSE,,,Bright,lots of nature,pretty flowers,cute stuff,fabric,healing,sour flavors
+#287,,Glaceon,Trade,,FALSE,,,Cool,lots of water,shiny stuff,cute stuff,glass stuff,group activities,sweet flavors
+#288,,Sylveon,Hype,,FALSE,,,Warm,cute stuff,lots of nature,fabric,noisy stuff,round stuff,sweet flavors
+#289,,Kyogre,???,,FALSE,,,Humid,lots of water,ocean vibes,luxury,shiny stuff,glass stuff,dry flavors
+#290,,Raikou,Generate,,FALSE,,,Bright,electronics,nice breezes,shiny stuff,glass stuff,luxury,dry flavors
+#291,,Entei,Burn,,FALSE,,,Warm,lots of fire,stone stuff,symbols,exercise,luxury,bitter flavors
+#292,,Suicune,Water,,FALSE,,,Humid,lots of water,ocean vibes,cleanliness,watching stuff,healing,sour flavors
+#293,,Volcanion,Burn,,FALSE,,,Warm,lots of fire,lots of water,stone stuff,containers,symbols,spicy flavors
+#294,,Articuno,Fly,,FALSE,,,Cool,lots of water,nice breezes,shiny stuff,symbols,luxury,sour flavors
+#295,,Zapdos,Fly,,FALSE,,,Bright,electronics,nice breezes,glass stuff,symbols,luxury,spicy flavors
+#296,,Moltres,Fly,,FALSE,,,Warm,lots of fire,nice breezes,stone stuff,symbols,luxury,spicy flavors
+#297,,Lugia,???,,FALSE,,,Humid,strange stuff,nice breezes,lots of water,ocean vibes,symbols,dry flavors
+#298,,Ho-Oh,???,,FALSE,,,Warm,lots of fire,wooden stuff,nice breezes,lots of nature,symbols,spicy flavors
+#299,,Mewtwo,Teleport,,FALSE,,,Dark,strange stuff,watching stuff,letters and words,complicated stuff,stone stuff,dry flavors
+#300,,Mew,Teleport,,FALSE,,,Warm,strange stuff,watching stuff,luxury,complicated stuff,play spaces,sweet flavors

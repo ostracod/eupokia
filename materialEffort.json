@@ -1,0 +1,206 @@
+[
+  {
+    "name": "armor fragment",
+    "effort": 500
+  },
+  {
+    "name": "aspear berry",
+    "effort": 5
+  },
+  {
+    "name": "beach sand",
+    "effort": 1
+  },
+  {
+    "name": "black paint",
+    "effort": 3
+  },
+  {
+    "name": "blue paint",
+    "effort": 3
+  },
+  {
+    "name": "brick",
+    "effort": 3
+  },
+  {
+    "name": "chesto berry",
+    "effort": 5
+  },
+  {
+    "name": "concrete",
+    "effort": 2
+  },
+  {
+    "name": "copper ingot",
+    "effort": 3
+  },
+  {
+    "name": "crystal fragment",
+    "effort": 5
+  },
+  {
+    "name": "cyan paint",
+    "effort": 3
+  },
+  {
+    "name": "fluff",
+    "effort": 2
+  },
+  {
+    "name": "glass",
+    "effort": 2
+  },
+  {
+    "name": "glowing mushrooms",
+    "effort": 5
+  },
+  {
+    "name": "glowing stone",
+    "effort": 4
+  },
+  {
+    "name": "gold ingot",
+    "effort": 6
+  },
+  {
+    "name": "green paint",
+    "effort": 3
+  },
+  {
+    "name": "iron ingot",
+    "effort": 3
+  },
+  {
+    "name": "iron ore",
+    "effort": 2
+  },
+  {
+    "name": "leaf",
+    "effort": 2
+  },
+  {
+    "name": "leppa berry",
+    "effort": 5
+  },
+  {
+    "name": "limestone",
+    "effort": 2
+  },
+  {
+    "name": "lum berry",
+    "effort": 5
+  },
+  {
+    "name": "lumber",
+    "effort": 2
+  },
+  {
+    "name": "nonburnable garbage",
+    "effort": 2
+  },
+  {
+    "name": "paper",
+    "effort": 3
+  },
+  {
+    "name": "pecha berry",
+    "effort": 5
+  },
+  {
+    "name": "pink paint",
+    "effort": 3
+  },
+  {
+    "name": "pokemetal",
+    "effort": 5
+  },
+  {
+    "name": "rainbow feather",
+    "effort": 100
+  },
+  {
+    "name": "rare pokemetal",
+    "effort": 50
+  },
+  {
+    "name": "rawst berry",
+    "effort": 5
+  },
+  {
+    "name": "red paint",
+    "effort": 3
+  },
+  {
+    "name": "roserade tea",
+    "effort": 100
+  },
+  {
+    "name": "sea glass fragments",
+    "effort": 2
+  },
+  {
+    "name": "seashell",
+    "effort": 2
+  },
+  {
+    "name": "silver feather",
+    "effort": 100
+  },
+  {
+    "name": "small log",
+    "effort": 2
+  },
+  {
+    "name": "squishy clay",
+    "effort": 2
+  },
+  {
+    "name": "stardust",
+    "effort": 2
+  },
+  {
+    "name": "stone",
+    "effort": 2
+  },
+  {
+    "name": "strange strings",
+    "effort": 500
+  },
+  {
+    "name": "striped soil",
+    "effort": 1
+  },
+  {
+    "name": "sturdy stick",
+    "effort": 2
+  },
+  {
+    "name": "tinkagear",
+    "effort": 4
+  },
+  {
+    "name": "twine",
+    "effort": 2
+  },
+  {
+    "name": "vine rope",
+    "effort": 2
+  },
+  {
+    "name": "wastepaper",
+    "effort": 2
+  },
+  {
+    "name": "white paint",
+    "effort": 3
+  },
+  {
+    "name": "wildflowers",
+    "effort": 3
+  },
+  {
+    "name": "yellow paint",
+    "effort": 3
+  }
+]
