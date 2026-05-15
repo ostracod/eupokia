@@ -2,6 +2,7 @@
 import * as fs from "fs";
 import { createEntryMap } from "./utils.js";
 
+console.log("Reading JSON files...");
 const towns = JSON.parse(fs.readFileSync("./townsWithoutItems.json", "utf8"));
 const { items } = JSON.parse(fs.readFileSync("./itemsAndPokes.json", "utf8"));
 const materials = JSON.parse(fs.readFileSync("./materialEffort.json", "utf8"));
@@ -174,8 +175,9 @@ for (const town of towns) {
     }
 }
 
-console.log("Writing JSON to file...");
-fs.writeFileSync("./townsWithItems.json", JSON.stringify(towns));
+const destPath = "./townsWithItems.json";
+console.log(`Writing to ${destPath}...`);
+fs.writeFileSync(destPath, JSON.stringify(towns));
 
 console.log("Finished.");
 

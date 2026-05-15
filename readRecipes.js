@@ -2,10 +2,13 @@
 import * as fs from "fs";
 import { parse as parseCsv } from "csv-parse/sync";
 
-console.log("Reading recipes CSV file...");
+const srcPath = "./itemRecipes.csv";
+console.log(`Reading from ${srcPath}...`);
+const recipesCsv = fs.readFileSync(srcPath, "utf8");
 
-const pokemonCsv = fs.readFileSync("./itemRecipes.csv", "utf8");
-const rows = parseCsv(pokemonCsv, { skip_empty_lines: true });
+console.log("Converting CSV to JSON...");
+
+const rows = parseCsv(recipesCsv, { skip_empty_lines: true });
 const tableRowIndex = 5;
 const columnNames = rows[tableRowIndex];
 const categoryIndex = columnNames.indexOf("Category");
@@ -26,9 +29,9 @@ for (let index = tableRowIndex + 1; index < rows.length; index++) {
     items.push({ name, category, materials });
 }
 
-console.log("Writing recipes JSON file...");
-
-fs.writeFileSync("./itemRecipes.json", JSON.stringify(items));
+const destPath = "./itemRecipes.json";
+console.log(`Writing to ${destPath}...`);
+fs.writeFileSync(destPath, JSON.stringify(items));
 
 console.log("Finished.");
 

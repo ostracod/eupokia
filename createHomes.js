@@ -86,17 +86,21 @@ const evolveTown = (pokemonList) => {
             bestTown = town;
         }
     }
+    bestTown.score = 20 - (bestTown.cost / bestTown.homes.length);
     return bestTown;
 };
 
 const assignHomes = (pokemonList) => {
     let bestTown = null;
-    for (let count = 0; count < 1000; count++) {
+    const maxCount = 1000;
+    for (let count = 0; count < maxCount; count++) {
         const shuffledPokes = shuffleList(pokemonList);
         const town = evolveTown(shuffledPokes);
         if (bestTown === null || town.cost < bestTown.cost) {
             bestTown = town;
-            console.log (`Iteration count = ${count}; Cost = ${bestTown.cost}`);
+        }
+        if (count % 50 === 0) {
+            console.log(`Progress: ${Math.round(100 * count / maxCount)}%   Score: ${bestTown.score.toFixed(3)}`);
         }
     }
     for (const home of bestTown.homes) {
@@ -105,7 +109,10 @@ const assignHomes = (pokemonList) => {
     return bestTown;
 };
 
-const allPokemon = JSON.parse(fs.readFileSync("./itemsAndPokes.json", "utf8")).pokes;
+
+const srcPath = "./itemsAndPokes.json";
+console.log(`Reading from ${srcPath}...`);
+const allPokemon = JSON.parse(fs.readFileSync(srcPath, "utf8")).pokes;
 
 for (const pokemon of allPokemon) {
     const nextFavorites = [];
@@ -138,27 +145,33 @@ for (const pokemon of allPokemon) {
 const separator = "===============================";
 const towns = [];
 for (const [habitat, pokemonList] of habitatPokes.entries()) {
+    console.log(`\nCreating ${habitat} homes...`);
     const town = assignHomes(pokemonList);
     town.habitat = habitat;
     towns.push(town);
+    console.log("");
     console.log(separator);
-    console.log("         " + habitat.toUpperCase());
+    console.log(`         ${habitat.toUpperCase()} TOWN`);
     console.log(separator);
-    for (const home of town.homes) {
+    const { homes } = town;
+    for (let index = 0; index < homes.length; index++) {
+        const home = homes[index];
         const pokemonNames = [];
         for (const pokemon of home.pokemonList) {
             if (pokemon !== null) {
                 pokemonNames.push(pokemon.name);
             }
         }
-        console.log(`(${home.favorites.length}) ${pokemonNames.join(", ")}`);
+        console.log(`Home #${index + 1}: ${pokemonNames.join(", ")}`);
     }
-    console.log(`Total cost: ${town.cost}`);
-    console.log("");
+    console.log(`Town score: ${town.score.toFixed(3)}`);
 }
+console.log("");
 
-console.log("Writing towns to JSON file...");
-fs.writeFileSync("./townsWithoutItems.json", JSON.stringify(towns));
+const destPath = "./townsWithoutItems.json";
+console.log(`Writing to ${destPath}...`);
+fs.writeFileSync(destPath, JSON.stringify(towns));
+
 console.log("Finished.");
 
 

@@ -34,17 +34,18 @@ To assign Pokemon and items to homes, perform these steps in order:
 
 1. Open a terminal and clone this repository on your computer: `git clone https://github.com/ostracod/eupokia.git`
 1. Navigate to the repo directory: `cd eupokia`
-1. Convert the Pokemon CSV file to a JSON file: `node ./readPokemon.js`
-1. Convert the recipes CSV file to a JSON file: `node ./readRecipes.js`
-1. Merge Pokemon and recipes into a single JSON file: `node ./mergeFavorites.js`
+1. Install Node.js dependencies: `npm install`
+1. Convert the Pokemon CSV file to a JSON file: `node readPokemon.js`
+1. Convert the recipes CSV file to a JSON file: `node readRecipes.js`
+1. Merge Pokemon and recipes into a single JSON file: `node mergeFavorites.js`
 1. Edit `feasibleItems.txt` in a text editor. See the section named "Feasible Items" in this README for instructions on how to update the file.
-1. Convert the feasible items TXT file to a JSON file: `node ./readFeasibleItems.js`
-1. Ensure that each favorite has at least one feasible item: `node ./getFeasibleFavorites.js`
-1. Assign Pokemon to homes: `node ./createHomes.js`
+1. Convert the feasible items TXT file to a JSON file: `node readFeasibleItems.js`
+1. Ensure that each favorite has at least one feasible item: `node getFeasibleFavorites.js`
+1. Assign Pokemon to homes: `node createHomes.js`
     * This takes a little time.
-1. Optionally view favorites of Pokemon assigned to homes: `node ./printHomeFavorites.js`
-1. Assign items to homes: `node ./assignItems.js`
-1. View Pokemon and items assigned to homes: `node ./printHomeItems.js`
+1. Optionally view favorites of Pokemon assigned to homes: `node printHomeFavorites.js`
+1. Assign items to homes: `node assignItems.js`
+1. View Pokemon and items assigned to homes: `node printHomeItems.js`
 
 ## Feasible Items
 

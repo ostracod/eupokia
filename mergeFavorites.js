@@ -2,6 +2,7 @@
 import * as fs from "fs";
 import { createEntryMap } from "./utils.js";
 
+console.log("Reading JSON files...");
 const pokes1 = JSON.parse(fs.readFileSync("./pokemon.json", "utf8"));
 const items1 = JSON.parse(fs.readFileSync("./itemRecipes.json", "utf8"));
 const itemsAndPokes = JSON.parse(fs.readFileSync("./favoriteScrape.json", "utf8"));
@@ -46,9 +47,8 @@ lowerCaseFavorites(pokes1);
 lowerCaseFavorites(pokes2);
 const pokeMap1 = createEntryMap(pokes1);
 const pokeMap2 = createEntryMap(pokes2);
-findMissingEntries(pokeMap1, pokeMap2, 'pokeMap1', 'pokeMap2');
+//findMissingEntries(pokeMap1, pokeMap2, 'pokeMap1', 'pokeMap2');
 
-console.log("");
 for (const [name, poke1] of pokeMap1) {
     const poke2 = pokeMap2.get(name);
     if (typeof poke2 === "undefined") {
@@ -58,10 +58,10 @@ for (const [name, poke1] of pokeMap1) {
     if (mergedFavorites.length === 6) {
         poke2.favorites = mergedFavorites;
     } else {
-        console.log(`${name} does not have exactly 6 favorites!`);
-        console.log(poke1.favorites.sort().join(", "));
-        console.log(poke2.favorites.sort().join(", "));
-        console.log("");
+        //console.log(`${name} does not have exactly 6 favorites!`);
+        //console.log(poke1.favorites.sort().join(", "));
+        //console.log(poke2.favorites.sort().join(", "));
+        //console.log("");
         poke2.favorites = poke1.favorites;
     }
 }
@@ -89,7 +89,9 @@ for (const [name, item2] of itemMap2) {
 }
 itemsAndPokes.items = mergedItems;
 
-fs.writeFileSync("./itemsAndPokes.json", JSON.stringify(itemsAndPokes));
+const destPath = "./itemsAndPokes.json";
+console.log(`Writing to ${destPath}...`);
+fs.writeFileSync(destPath, JSON.stringify(itemsAndPokes));
 
 console.log("Finished.");
 

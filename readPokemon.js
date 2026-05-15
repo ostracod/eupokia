@@ -2,9 +2,12 @@
 import * as fs from "fs";
 import { parse as parseCsv } from "csv-parse/sync";
 
-console.log("Reading Pokemon CSV file...");
+const srcPath = "./pokemon.csv";
+console.log(`Reading from ${srcPath}...`);
+const pokemonCsv = fs.readFileSync(srcPath, "utf8");
 
-const pokemonCsv = fs.readFileSync("./pokemon.csv", "utf8");
+console.log("Converting CSV to JSON...");
+
 const rows = parseCsv(pokemonCsv, { skip_empty_lines: true });
 const columnNames = rows[0];
 const pokeNumberIndex = columnNames.indexOf("Number");
@@ -44,9 +47,9 @@ for (let index = 1; index < rows.length; index++) {
     pokemonList.push(pokemon);
 }
 
-console.log("Writing Pokemon JSON file...");
-
-fs.writeFileSync("./pokemon.json", JSON.stringify(pokemonList));
+const destPath = "./pokemon.json";
+console.log(`Writing to ${destPath}...`);
+fs.writeFileSync(destPath, JSON.stringify(pokemonList));
 
 console.log("Finished.");
 

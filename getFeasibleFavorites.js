@@ -1,7 +1,8 @@
 
 import * as fs from "fs";
-import { createEntryMap } from "./utils.js";
+import { capitalize, createEntryMap } from "./utils.js";
 
+console.log("Reading JSON files...");
 const { items, pokes } = JSON.parse(fs.readFileSync("./itemsAndPokes.json", "utf8"));
 const itemRecipes = JSON.parse(fs.readFileSync("./itemRecipes.json", "utf8"));
 const feasibleItems = JSON.parse(fs.readFileSync("./feasibleItems.json", "utf8"));
@@ -23,11 +24,7 @@ for (const feasibleItem of feasibleItems) {
     const itemKey = feasibleItem.name.toLowerCase();
     const item = itemMap.get(itemKey);
     if (typeof item === "undefined") {
-        if (recipeMap.has(itemKey)) {
-            console.log(`${itemName} does not satisfy any favorites.`);
-        } else {
-            console.log(`${itemName} does not exist!`);
-        }
+        console.log(`Warning: ${itemName} does not satisfy any favorites.`);
     } else {
         for (const favoriteName of item.favorites) {
             const favorite = favoriteMap.get(favoriteName);
@@ -35,11 +32,23 @@ for (const feasibleItem of feasibleItems) {
         }
     }
 }
-const favoriteList = Array.from(favoriteMap.values());
+console.log("");
+let errorCount = 0;
+const favorites = Array.from(favoriteMap.values());
+for (const favorite of favorites) {
+    if (favorite.items.length <= 0) {
+        console.log(`ERROR: "${capitalize(favorite.name)}" favorite is not satisfied by any item!`);
+        errorCount += 1;
+    }
+}
+if (errorCount <= 0) {
+    console.log("Every favorite is satisfied by at least one item. Good! :-)");
+}
+console.log("");
 
-console.log("Writing JSON to file...");
-
-fs.writeFileSync("./feasibleFavorites.json", JSON.stringify(favoriteList, null, 2));
+const destPath = "./feasibleFavorites.json";
+console.log(`Writing to ${destPath}...`);
+fs.writeFileSync(destPath, JSON.stringify(favorites, null, 2));
 
 console.log("Finished.");
 

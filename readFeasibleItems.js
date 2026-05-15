@@ -1,7 +1,11 @@
 
 import * as fs from "fs";
 
-const lines = fs.readFileSync("./feasibleItems.txt", "utf8").split("\n");
+const srcPath = "./feasibleItems.txt";
+console.log(`Reading from ${srcPath}...`);
+const lines = fs.readFileSync(srcPath, "utf8").split("\n");
+
+console.log("Converting TXT to JSON...");
 
 const items = [];
 let category = null;
@@ -30,6 +34,10 @@ for (let line of lines) {
     }
 }
 
-fs.writeFileSync("./feasibleItems.json", JSON.stringify(items));
+const destPath = "./feasibleItems.json";
+console.log(`Writing to ${destPath}...`);
+fs.writeFileSync(destPath, JSON.stringify(items));
+
+console.log("Finished.");
 
 
