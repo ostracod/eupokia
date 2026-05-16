@@ -38,7 +38,7 @@ To assign Pokemon and items to homes, perform these steps in order:
 1. Convert the Pokemon CSV file to a JSON file: `node readPokemon.js`
 1. Convert the recipes CSV file to a JSON file: `node readRecipes.js`
 1. Merge Pokemon and recipes into a single JSON file: `node mergeFavorites.js`
-1. Edit `feasibleItems.txt` in a text editor. See the section named "Feasible Items" in this README for instructions on how to update the file.
+1. Edit `feasibleItems.txt` in a text editor. **See the section named "Feasible Items" in this README for instructions on how to update the file.**
 1. Convert the feasible items TXT file to a JSON file: `node readFeasibleItems.js`
 1. Ensure that each favorite has at least one feasible item: `node getFeasibleFavorites.js`
 1. Assign Pokemon to homes: `node createHomes.js`
@@ -47,13 +47,22 @@ To assign Pokemon and items to homes, perform these steps in order:
 1. Assign items to homes: `node assignItems.js`
 1. View Pokemon and items assigned to homes: `node printHomeItems.js`
 
+You should also give food to Pokemon which satisfy their favorite flavors. I recommend placing picnic baskets so that Pokemon can take food whenever they are hungry. The `printHomeItems.js` script shows the favorite flavor of each Pokemon, so you can easily determine which food to give them.
+
 ## Feasible Items
 
-TODO: Write this section.
+The script `assignItems.js` will only assign items to homes which are specified in `feasibleItems.txt`. Depending on your progress in the game, some items may or may not be available for your homes. You should update `feasibleItems.txt` to only contain items which you can easily craft OR which you have collected in large quantities. **Make sure to spell item names exactly as listed in the game.**
 
-## Known Limitations
+Furthermore, you must specify each item under the correct category:
 
-TODO: Write this section.
+* The categories "Bright", "Humid", "Dry", "Warm", and "Cool" should contain items which complement their respective habitats.
+    * I don't think there are any items which complement the "Dark" category, so I excluded that category from the file.
+* The category "Big bed" should contain big beds (occupying a 2x2 area).
+* The category "Neutral" should contain items which are not big beds and do not contradict any habitat.
+
+The game does not explicitly state whether an item complements a habitat, so you need to use your best judgement. In some cases, it is unclear whether an item complements a habitat. For example, it seems like the toilet could complement the "Humid" habitat (it contains some water?), but I'm not sure. **In these cases, you should list the item under the habitat category ending with a question mark.** The `assignItems.js` script will avoid assigning such items to Pokemon which prefer the opposite habitat, in case the item contradicts the habitat. For example, if you write "Toilet?", the script will not assign toilets to Pokemon who prefer a dry habitat. 
+
+Also, you should make sure `feasibleItems.txt` contains at least one item which satisfies each favorite. Use the script `getFeasibleFavorites.js` as specified in the "Usage Instructions" section to check whether every favorite is satisfied. In my case, I added "Punching bag" to my feasible items to satisfy the "Exercise" favorite. I don't have the recipe for a punching bag, so the item is expensive to craft (I need to use the 3D printer). However, I need to eat the cost if I want to satisfy all favorites.
 
 ## Input Data
 
@@ -77,6 +86,19 @@ The scripts in this repo use the following files as input:
 
 ## Methodology
 
-TODO: Write this section.
+The scripts in this repo find a solution in two steps:
+
+1. `createHomes.js` assigns Pokemon to homes so that the number of unique favorites per home is minimized.
+1. `assignItems.js` assigns items to homes so that the total crafting effort is minimized.
+
+`createHomes.js` uses a genetic algorithm to evolve homes. The script begins with a random assignment of Pokemon to homes. Then the script randomly swaps pairs of Pokemon, and evaluates whether the new assignment reduces the number of unique favorites per home. This process is repeated many times to avoid a local minimum.
+
+`assignItems.js` uses a greedy algorithm. When assigning each item, the script picks the item with the lowest crafting effort. The script attempts various orders of choosing a habitat complement, big bed, toy, and decoration as the initial items in a home. After assigning these initial items, the script picks items to fulfill all unsatisfied Pokemon favorites.
+
+## Known Limitations
+
+Finding a perfectly optimal assignment of Pokemon and items to homes is extremely difficult (maybe NP-hard?), but the scripts in this repo will find a "pretty good" solution. Ideally the solver would try to assign Pokemon and items to home at the same time to minimize cost. However, solving them separately has a silver lining: As you unlock new item recipes, you can update `feasibleItems.txt` and re-assign items to homes while keeping Pokemon in the same homes.
+
+My input data does not account for event Pokemon very well, such as Hoppip and Sableye. Some of them are missing favorites. The game may be updated in the future with new event Pokemon as well. For the time being, you should put event Pokemon in their own special homes and manually assign items to them.
 
 
